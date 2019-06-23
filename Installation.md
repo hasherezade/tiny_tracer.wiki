@@ -1,0 +1,25 @@
+Prerequisits
+=
+Tiny Tracer is a PIN tool, it means in order to run it you need Intel PIN platform.
+
+Intel PIN is available for free [here](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads). PIN's license does not allow for distribution of the tools in a compiled, that's why you need to compile it from the sources.
+
+To compile Tiny Tracer, you need:
++ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
++ [PIN](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : minimum 3.7
+
+How to compile
+=
+Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`, but you can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
+
+Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. Now open the `TinyTracer.vcxproj` in Visual Studio and compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
+
+After compiling the sources, you can use a batch script: `move_dlls.bat` to copy both of them into the installation directory under the desired names: `TinyTracer32.dll` and `TinyTracer64.dll`.
+
+How to install
+=
+The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
+If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
+
+Go to the directory install32_64 and read the [`README.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/README.txt), to confirm that all the paths are set valid. If everything is OK, you can run the [`add_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/add_menu.reg) in order to add your PIN tracer to the context menu.
+
