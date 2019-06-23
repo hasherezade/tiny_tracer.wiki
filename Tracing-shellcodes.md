@@ -34,3 +34,20 @@ Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
 ```
 At the line `6b1b8;called: ?? [b337000+0]` the execution was redirected to the shellcode. The base address of the shellcode was `b337000`.<br/>
 The lines starting with `> ` indicate the calls made from within this shellcode.
+
+If we run the same file with tracing shellcodes disabled (FOLLOW_SHELLCODES=0):
+
+```
+1000;section: 
+1005;->.teddy
+6b001;section: .teddy
+6b0ed;kernel32.VirtualAlloc
+6b11b;kernel32.VirtualAlloc
+6b1ad;kernel32.VirtualFree
+6b1b8;called: ?? [b347000+0]
+1014;section: 
+1014;called: ?? [b33f000+17]
+271d6;called: ?? [b454000+6c0]
+```
+
+We will see only the calls from the main module into the shellcode, but we will not see what happens inside the shellcode.
