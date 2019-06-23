@@ -40,3 +40,7 @@ Go to the directory `install32_64` and read the [`README.txt`](https://github.co
 As a result you should see the additional option `Run with PIN`:
 
 ![PIN in the context menu](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/run_with_pin.png)
+
+If the setup was correct, running the executable with PIN will cause a similar info to show up:
+
+![tracing](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tracing.png)
