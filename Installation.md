@@ -12,9 +12,15 @@ How to compile
 =
 Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`, but you can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
 
-Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. Now open the `TinyTracer.vcxproj` in Visual Studio and compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
+Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. 
+
+![tiny_tracer_copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tiny_tracer_copied.png)
+
+Now open the `TinyTracer.vcxproj` in Visual Studio and compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
 
 After compiling the sources, you can use a batch script: `move_dlls.bat` to copy both of them into the installation directory under the desired names: `TinyTracer32.dll` and `TinyTracer64.dll`.
+
+![TinyTracer DLLs copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/dlls_copied.png)
 
 How to install
 =
