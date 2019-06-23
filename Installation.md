@@ -10,7 +10,11 @@ To compile Tiny Tracer, you need:
 
 How to compile
 =
-Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`, but you can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
+Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`:
+
+![install dir](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/install_dir.png)
+
+You can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
 
 Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. 
 
