@@ -35,6 +35,8 @@ Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
 At the line `6b1b8;called: ?? [b337000+0]` the execution was redirected to the shellcode. The base address of the shellcode was `b337000`.<br/>
 The lines starting with `> ` indicate the calls made from within this shellcode.
 
+***
+
 If we run the same file with tracing shellcodes disabled (FOLLOW_SHELLCODES=0):
 
 ```
