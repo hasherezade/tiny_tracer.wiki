@@ -16,3 +16,19 @@ Example
 -
 To test what is the difference between those two settings, you may try to run [this example](https://tuts4you.com/download/160/).
 
+Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
+
+```
+1000;section: 
+1005;->.teddy
+6b001;section: .teddy
+6b0ed;kernel32.VirtualAlloc
+6b11b;kernel32.VirtualAlloc
+6b1ad;kernel32.VirtualFree
+6b1b8;called: ?? [b337000+0]
+> b337000+74;kernel32.GetModuleHandleA
+> b337000+8a;kernel32.GetProcAddress
+> b337000+9e;kernel32.GetProcAddress
+> b337000+c4;kernel32.VirtualAlloc
+> b337000+fb;kernel32.VirtualFree
+```
