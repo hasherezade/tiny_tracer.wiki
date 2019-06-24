@@ -32,7 +32,11 @@ Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
 > b337000+c4;kernel32.VirtualAlloc
 > b337000+fb;kernel32.VirtualFree
 ```
-At the line `6b1b8;called: ?? [b337000+0]` the execution was redirected to the shellcode. The base address of the shellcode was `b337000`.<br/>
+At the line:
+```
+6b1b8;called: ?? [b337000+0]
+```
+- the execution was redirected into a shellcode. The base address of the shellcode was `b337000`.<br/>
 The lines starting with `> ` indicate the calls made from within this shellcode.
 
 ***
