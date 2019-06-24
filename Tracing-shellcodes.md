@@ -36,7 +36,7 @@ At the line:
 ```
 6b1b8;called: ?? [b337000+0]
 ```
-- the execution was redirected into a shellcode. The base address of the shellcode was `b337000`.<br/>
+the execution was redirected into a shellcode. The base address of the shellcode was `b337000`.<br/>
 The lines starting with `> ` indicate the calls made from within this shellcode.
 
 ***
