@@ -1,4 +1,4 @@
-Prerequisits
+Prerequisites
 =
 Tiny Tracer is a PIN tool, it means in order to run it you need Intel PIN platform.
 
