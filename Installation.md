@@ -45,4 +45,6 @@ If the setup was correct, running the executable with PIN will cause a similar i
 
 ![tracing](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tracing.png)
 
+As the execution progress, the log will be saved in a file with a `.tag` extension.
+
 For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
