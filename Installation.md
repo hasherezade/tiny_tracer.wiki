@@ -44,3 +44,5 @@ As a result you should see the additional option `Run with PIN`:
 If the setup was correct, running the executable with PIN will cause a similar info to show up:
 
 ![tracing](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tracing.png)
+
+For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
