@@ -37,7 +37,7 @@ If your PIN platform is in `C:\pin`, you don't have to make any changes in the s
 
 Go to the directory `install32_64` and read the [`README.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/README.txt), to confirm that all the paths are set valid. If everything is OK, you can run the [`add_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/add_menu.reg) in order to add your PIN tracer to the context menu.
 
-As a result you should see the additional option `Run with PIN`:
+As a result you should see the additional option `Run with PIN (Tiny Tracer)`:
 
 ![PIN in the context menu](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/run_with_pin.png)
 
