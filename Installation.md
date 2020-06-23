@@ -35,7 +35,11 @@ How to install
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
 If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
 
-Go to the directory `install32_64` and read the [`README.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/README.txt), to confirm that all the paths are set valid. If everything is OK, you can run the [`add_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/add_menu.reg) in order to add your PIN tracer to the context menu.
+Go to the directory `install32_64`, where the installation scripts are located.
+
+If you had the TinyTracer already installed, make sure that you remove the previous installation by running [`delete_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/delete_menu.reg) before you continue.
+
+Then, read the [`README.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/README.txt), to confirm that all the paths are set valid. If everything is OK, you can run the [`add_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/add_menu.reg) in order to add your PIN tracer to the context menu.
 
 As a result you should see the additional option `Run with PIN (Tiny Tracer)`:
 
