@@ -35,7 +35,7 @@ How to install
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
 If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
 
-Go to the directory `install32_64`, where the installation scripts are located.
+Go to the directory `install32_64`, where the installation toolkit is located.
 
 If you had the TinyTracer already installed, make sure that you remove the previous installation by running [`delete_menu.reg`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/delete_menu.reg) before you continue.
 
