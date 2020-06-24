@@ -12,8 +12,8 @@ In some cases you may want to disable it, then just change the value to 0.
 set FOLLOW_SHELLCODES=0
 `
 
-Example
--
+## Example
+
 To test what is the difference between those two settings, you may try to run [this example](https://tuts4you.com/download/160/).
 
 Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
