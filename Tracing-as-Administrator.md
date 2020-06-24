@@ -4,6 +4,12 @@ You can use the menu `Run with PIN (Tiny Tracer) - as Administrator` to elevate 
 
 ## Troubleshooting
 
+It may happen that your system's settings prevent from running the tracer as an Administrator. In such case, you will find the error description on the console. For example:
+
+```
+1327: Account restrictions are preventing this user from signing in. [...]
+```
+
 Make sure that your Administrator account is enabled in the group policy, otherwise this feature won't work. 
 
 #### Example: Windows 10
@@ -12,3 +18,5 @@ In Group Policy Editor, select:
 
 + `Computer Configuration` -> `Windows Settings` -> `Security Settings` -> `Local Policies` -> `Security Options` 
   + ` Accounts: Administrator account status`:`Enabled`
+
+Depending on your specific error, you may also need some other changes in the group policy.
