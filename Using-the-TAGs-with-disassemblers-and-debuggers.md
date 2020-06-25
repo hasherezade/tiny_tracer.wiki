@@ -9,3 +9,11 @@ The tag format is natively supported by PE-bear.
 ## IDA Pro
 
 You can load the tags into your IDA database with the help of [IFL plugin](https://github.com/hasherezade/IDA_ifl).
+
+Step 1:
+
+![](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida1.png)
+
+Step 2:
+
+![](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida2.png)
