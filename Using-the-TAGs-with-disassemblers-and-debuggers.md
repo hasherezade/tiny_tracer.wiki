@@ -6,6 +6,8 @@ You can load them into other tools, to annotate the code.
 
 The tag format is natively supported by [PE-bear](https://github.com/hasherezade/pe-bear-releases).
 
+![](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/tags_panel.png)
+
 ## IDA Pro
 
 You can load the tags into your IDA database with the help of [IFL plugin](https://github.com/hasherezade/IDA_ifl).
