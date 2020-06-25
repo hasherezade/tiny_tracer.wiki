@@ -4,7 +4,7 @@ You can load them into other tools, to annotate the code.
 
 ## PE-bear
 
-The tag format is natively supported by PE-bear.
+The tag format is natively supported by [PE-bear](https://github.com/hasherezade/pe-bear-releases).
 
 ## IDA Pro
 
