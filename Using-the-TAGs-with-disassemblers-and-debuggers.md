@@ -24,7 +24,7 @@ Step 2:
 
 ## x64dbg
 
-You need to use a converter to create a script that will populate your view with the collected tags:
+You need to use a [tag_converter](https://github.com/hasherezade/tag_converter) to create a script that will populate your view with the collected tags:
 
 [Read more](https://github.com/hasherezade/tag_converter)
 
