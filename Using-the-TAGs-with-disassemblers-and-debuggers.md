@@ -21,3 +21,10 @@ Step 1:
 Step 2:
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida2.png)
+
+## x64dbg
+
+You need to use a converter to create a script that will populate your view with the collected tags:
+
+[Read more](https://github.com/hasherezade/tag_converter)
+
