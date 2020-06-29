@@ -28,3 +28,8 @@ You need to use a converter to create a script that will populate your view with
 
 [Read more](https://github.com/hasherezade/tag_converter)
 
+Example - a tag loaded into x64dbg:
+
+![](https://raw.githubusercontent.com/wiki/hasherezade/tag_converter/img/tagged_line.png)
+
+
