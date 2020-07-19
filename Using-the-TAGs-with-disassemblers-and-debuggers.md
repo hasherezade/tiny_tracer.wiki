@@ -32,4 +32,6 @@ Example - a tag loaded into x64dbg:
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/tag_converter/img/tagged_line.png)
 
+## Ghidra
 
+[Read more](https://github.com/Dump-GUY/ghidra_scripts)
