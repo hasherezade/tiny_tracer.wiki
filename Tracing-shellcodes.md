@@ -6,6 +6,12 @@ Usually we want to trace what happens there too. That's why TinyTracer has the o
 set FOLLOW_SHELLCODES=1
 `
 
+By default, only the first shellcode called from the traced PE is followed. If you want to go deeper, and follow them recursively, change the option to 2.
+
+`
+set FOLLOW_SHELLCODES=2
+`
+
 In some cases you may want to disable it, then just change the value to 0.
 
 `
