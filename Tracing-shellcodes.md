@@ -22,7 +22,7 @@ set FOLLOW_SHELLCODES=0
 
 To test what is the difference between those two settings, you may try to run [this example](https://tuts4you.com/download/160/).
 
-Fragment of the tag file generated with FOLLOW_SHELLCODES=1:
+Fragment of the tag file generated with `FOLLOW_SHELLCODES=1`:
 
 ```
 1000;section: 
@@ -47,7 +47,7 @@ The lines starting with `> ` indicate the calls made from within this shellcode.
 
 ***
 
-If we run the same file with tracing shellcodes disabled (FOLLOW_SHELLCODES=0):
+If we run the same file with tracing shellcodes disabled (`FOLLOW_SHELLCODES=0`):
 
 ```
 1000;section: 
