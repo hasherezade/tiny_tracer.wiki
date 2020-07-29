@@ -20,8 +20,9 @@ Once you have your PIN unpacked, you need to clone/copy the sources of tiny trac
 
 ![tiny_tracer_copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tiny_tracer_copied.png)
 
-Now open the `TinyTracer.vcxproj` in Visual Studio and compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
+Now open the `TinyTracer.vcxproj` in Visual Studio.  For the purpose of backward compatibility, the project is targeted to Visual Studio 2012, but you can easily retarget it to any newer version. To do so, right click on the solution head, and choose `Retarget solution` from the menu.
 
+Compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
 After compiling the sources, you can use a batch script: [`move_dlls.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/move_dlls.bat):
 
 ![move_dlls.bat](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/move_dlls.png)
