@@ -35,3 +35,7 @@ Example - a tag loaded into x64dbg:
 ## Ghidra
 
 ✔ [Read more](https://github.com/Dump-GUY/ghidra_scripts)
+
+### Cutter
+
+✔ [Read more](https://github.com/Dump-GUY/tiny_tracer_tag_to_cutter)
