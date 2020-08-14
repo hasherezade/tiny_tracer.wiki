@@ -16,7 +16,7 @@ Once you downloaded the PIN platform, you need to unpack it to your destination 
 
 You can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
 
-Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. 
+Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. For the default configuration to work, the root directory of TinyTracer should be: `tiny_tracer`.
 
 ![tiny_tracer_copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tiny_tracer_copied.png)
 
