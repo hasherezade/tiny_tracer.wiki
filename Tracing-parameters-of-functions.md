@@ -1,5 +1,7 @@
 Tiny Tracer allows you to log parameters with which the selected functions have been called.
 
+### Enabling the parameters watch
+
 In order to enable this option, you need to:
 
 1. Create a list of functions that you want to watch, in the following format:
@@ -13,6 +15,7 @@ For example:
 ```
 Kernel32;LoadLibraryW;1
 kernel32;LoadLibraryA;1
+KERNEL32;GetProcAddress;2
 ```
 
 2. Save this list into a file.
@@ -25,4 +28,32 @@ In the [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/insta
 rem WATCH_BEFORE - a file with a list of functions which's parameters will be logged before execution
 rem The file must be a list of records in a format: [dll_name];[func_name];[parameters_count]
 set WATCH_BEFORE=%PIN_TOOLS_DIR%\params.txt
+```
+
+*Currently TinyTracer allows you to watch up to 300 functions, and up to 10 parameters in each*.
+
+### Results
+
+The logger can display a parameter in one of the formats:
+- ASCII string (i.e. `Arg[1] = "FlsAlloc"`)
+- Wide string (i.e. `Arg[1] = L"{7790769C-0471-11d2-AF11-00C04FA35D02}"`)
+- constant (i.e. `Arg[0] = 0x0000016c`)
+- pointer (i.e. `Arg[0] = ptr 0x76480000` )
+
+Detection of which of the formats should be applied happens automatically.
+
+Sample results:
+
+```
+40521;kernel32.GetProcAddress
+	Arg[0] = ptr 0x76480000
+	Arg[1] = "FlsAlloc"
+
+40534;kernel32.GetProcAddress
+	Arg[0] = ptr 0x76480000
+	Arg[1] = "FlsFree"
+
+40547;kernel32.GetProcAddress
+	Arg[0] = ptr 0x76480000
+	Arg[1] = "FlsGetValue"
 ```
