@@ -1,6 +1,6 @@
 Tiny Tracer allows you to log parameters with which the selected functions have been called.
 
-The parameters are logged **only** if the call was made from the module that was set as the object of tracing. This helps filtering out the noise.
+The parameters are logged **only** if the call was made from the module that was set as the object of tracing ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L20)). This helps filtering out the noise.
 
 ### Enabling the parameters watch
 
