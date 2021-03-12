@@ -26,7 +26,7 @@ KERNEL32;GetProcAddress;2
 
 3. Supply the path to the file into the PIN Tool, as a parameter `-b [your_list]`.
  
-In the [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) this parameter is already set, leading to the default list. You can update the file name into [WATCH_BEFORE variable](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L29), or replace the default file with your own.
+In the [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) this parameter is already set, leading to the default list. You can update the file name into [`WATCH_BEFORE` variable](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L29), or replace the default file with your own.
 
 ```bat
 rem WATCH_BEFORE - a file with a list of functions which's parameters will be logged before execution
