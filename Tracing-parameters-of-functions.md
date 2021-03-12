@@ -18,6 +18,8 @@ kernel32;LoadLibraryA;1
 KERNEL32;GetProcAddress;2
 ```
 
+*TinyTracer comes with a default list: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
+
 2. Save this list into a file.
 
 3. Supply the path to the file into the PIN Tool, as a parameter `-b [your_list]`.
