@@ -11,14 +11,14 @@ You can change it by editing the option (`TRACED_MODULE`) in [`run_me.bat`](http
 
 You will see the line:
 
-```
+```bat
 rem TRACED_MODULE - by default it is the main module, but it can be also a DLL within the traced process
 set TRACED_MODULE=%TARGET_APP%
 ```
 
 You need to change the traced module to your DLL, i.e.:
 
-```
+```bat
 rem TRACED_MODULE - by default it is the main module, but it can be also a DLL within the traced process
 set TRACED_MODULE=user32.dll
 ```
