@@ -1,5 +1,12 @@
-By default the traced module is the **main executable** (`TARGET_APP`). <br/>
-However, TinyTracer allows you to choose explicitly the module that you want to trace. For example, you may trace a DLL that is running within your main executable. <br/>
+After the complete [installation](https://github.com/hasherezade/tiny_tracer/wiki/Installation) Tiny Tracer allows you to trace EXE files as well as DLL files, simply by choosing an option from a context menu.
+
+If you choose to trace a DLL, it is being loaded and run by an app that is set in [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) - variable `DLL_LOAD`. 
+
+The PE that was selected from the menu is also the one that is set as a traced module (`TARGET_APP`). It means the API calls that are executed from this module are being logged.
+
+Sometimes, however, you may want to trace not the calls made by the executable that you run, but those made by one of the DLLs loaded within.
+TinyTracer allows you to choose explicitly the module that you want to trace.
+
 You can change it by editing the option (`TRACED_MODULE`) in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
 
 You will see the line:
