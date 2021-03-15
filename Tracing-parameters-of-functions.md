@@ -34,7 +34,7 @@ rem The file must be a list of records in a format: [dll_name];[func_name];[para
 set WATCH_BEFORE=%PIN_TOOLS_DIR%\params.txt
 ```
 
-*Currently TinyTracer allows you to watch up to 300 functions, and up to 10 parameters in each*.
+*Currently TinyTracer allows you to watch up to 10 parameters per function*.
 
 ### Results
 
