@@ -44,15 +44,26 @@ Log the offsets where the execution switches between one section and another of 
 Example - fragment of the log made with this section **enabled**:
 
 ```
-7e7ea;[.vmp0] -> [.text]
-11dd;section: [.text]
-1204;[.text] -> [.vmp0]
-4bbaf;section: [.vmp0]
-41b6c;called: C:\Windows\SysWOW64\user32.dll.GetUserObjectInformationW
-7e7ea;[.vmp0] -> [.text]
-11dd;section: [.text]
-1204;[.text] -> [.vmp0]
+1b41d;called: C:\Windows\SysWOW64\kernel32.dll.HeapDestroy
+17012;[.vmp0] -> [.vmp1]
+8b38e;section: [.vmp1]
+a3f70;[.vmp1] -> [.vmp0]
+16ff2;section: [.vmp0]
+17012;[.vmp0] -> [.vmp1]
+a3f72;section: [.vmp1]
+8ce24;called: C:\Windows\SysWOW64\kernel32.dll.LocalFree
+a3f70;called: C:\Windows\SysWOW64\kernel32.dll.ExitProcess
 ```
+
+We can see the execution going back and forth between two sections: `.text` and `.vmp0`. This characteristics is common for protectors using virtualization.
+
+If we disable this option, we won't see those transitions anymore. Example:
+
+```
+1b41d;called: C:\Windows\SysWOW64\kernel32.dll.HeapDestroy
+8ce24;called: C:\Windows\SysWOW64\kernel32.dll.LocalFree
+a3f70;called: C:\Windows\SysWOW64\kernel32.dll.ExitProcess
+``` 
 
 ### `LOG_SHELLCODES_TRANSITIONS`
 
