@@ -14,3 +14,33 @@ TRACE_RDTSC=False
 LOG_SECTIONS_TRANSITIONS=True
 LOG_SHELLCODES_TRANSITIONS=True
 ```
+
+### `ENABLE_SHORT_LOGGING`
+
+This option accepts boolean values. In case if it is **disabled**, full path of the DLL is logged. Example:
+
+```
+4934b;called: C:\Windows\SysWOW64\kernel32.dll.GetProcAddress
+```
+
+Otherwise only the DLL name is logged:
+
+```
+4934b;kernel32.dll.GetProcAddress
+```
+
+### `FOLLOW_SHELLCODES`
+
+Allows to enable various degrees of shellcode tracing. More details explained [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
+
+### `TRACE_RDTSC`
+
+Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.html) instruction (which is often used to detect that process is being watched/debugged).
+
+### `LOG_SECTIONS_TRANSITIONS`
+
+Log the offsets where the execution switches between one section and another of traced module.
+
+### `LOG_SHELLCODES_TRANSITIONS`
+
+Log the offsets where the execution switches between one shellcode and another.
