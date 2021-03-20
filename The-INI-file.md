@@ -41,6 +41,19 @@ Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.ht
 
 Log the offsets where the execution switches between one section and another of traced module.
 
+Example - fragment of the log made with this section **enabled**:
+
+```
+7e7ea;[.vmp0] -> [.text]
+11dd;section: [.text]
+1204;[.text] -> [.vmp0]
+4bbaf;section: [.vmp0]
+41b6c;called: C:\Windows\SysWOW64\user32.dll.GetUserObjectInformationW
+7e7ea;[.vmp0] -> [.text]
+11dd;section: [.text]
+1204;[.text] -> [.vmp0]
+```
+
 ### `LOG_SHELLCODES_TRANSITIONS`
 
 Log the offsets where the execution switches between one shellcode and another.
