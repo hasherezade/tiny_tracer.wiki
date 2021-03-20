@@ -1,7 +1,6 @@
 Tiny Tracer traces the PE file that was run. However, sometimes the PE module (especially if it is a malware or a protected application) may allocate additional memory pages and unpack there some code. Usually we want to trace what happens there too.
 
-We can configure tracing shellcodes with the help of the parameter `FOLLOW_SHELLCODES` in [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini).
-
+We can configure tracing shellcodes with the help of the parameter `FOLLOW_SHELLCODES` in [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini) (more about [the INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file)).
 
 This parameter is an enum.
 
