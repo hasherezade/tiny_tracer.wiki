@@ -24,9 +24,9 @@ rem The ini file specifying the settings of the tracer
 set SETTINGS_FILE=%PIN_TOOLS_DIR%\TinyTracer.ini
 ```
 
-### Options
+## Options
 
-#### `ENABLE_SHORT_LOGGING`
+### `ENABLE_SHORT_LOGGING`
 
 This option accepts boolean values. In case if it is **disabled**, full path of the DLL is logged. Example:
 
@@ -40,17 +40,17 @@ Otherwise only the DLL name is logged:
 4934b;kernel32.dll.GetProcAddress
 ```
 
-#### `FOLLOW_SHELLCODES`
+### `FOLLOW_SHELLCODES`
 
 Allows to enable various degrees of shellcode tracing. More details explained [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
 
-#### `TRACE_RDTSC`
+### `TRACE_RDTSC`
 
 Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.html) instruction (which is often used to detect that process is being watched/debugged).
 
 *By default, TinyTracer tries to bypass the anti-tracing check based on RDTSC, yet it does not log the occurrence of this instruction, in order to avoid possible noise.*
 
-#### `LOG_SECTIONS_TRANSITIONS`
+### `LOG_SECTIONS_TRANSITIONS`
 
 Log the offsets where the execution switches between one section and another of traced module.
 
@@ -78,6 +78,6 @@ If we disable this option, we won't see those transitions anymore. Example:
 a3f70;called: C:\Windows\SysWOW64\kernel32.dll.ExitProcess
 ``` 
 
-#### `LOG_SHELLCODES_TRANSITIONS`
+### `LOG_SHELLCODES_TRANSITIONS`
 
 Log the offsets where the execution switches between one shellcode and another.
