@@ -15,6 +15,15 @@ LOG_SECTIONS_TRANSITIONS=True
 LOG_SHELLCODES_TRANSITIONS=True
 ```
 
+You may change the default path to your INI file by editing the variable `SETTINGS_FILE` in [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
+
+Example:
+
+```bat
+rem The ini file specifying the settings of the tracer
+set SETTINGS_FILE=%PIN_TOOLS_DIR%\TinyTracer.ini
+```
+
 ### `ENABLE_SHORT_LOGGING`
 
 This option accepts boolean values. In case if it is **disabled**, full path of the DLL is logged. Example:
