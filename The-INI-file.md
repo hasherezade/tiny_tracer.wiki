@@ -37,6 +37,8 @@ Allows to enable various degrees of shellcode tracing. More details explained [h
 
 Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.html) instruction (which is often used to detect that process is being watched/debugged).
 
+*By default, TinyTracer tries to bypass the anti-tracing check based on RDTSC, yet it does not log the occurrence of this instruction, in order to avoid possible noise.*
+
 ### `LOG_SECTIONS_TRANSITIONS`
 
 Log the offsets where the execution switches between one section and another of traced module.
