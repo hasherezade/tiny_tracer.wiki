@@ -1,27 +1,31 @@
-By default, Tiny Tracer traces the PE file that was run. However, sometimes the PE module (especially if it is a malware or a protected application) may allocate additional memory pages and unpack there some code.
+Tiny Tracer traces the PE file that was run. However, sometimes the PE module (especially if it is a malware or a protected application) may allocate additional memory pages and unpack there some code.
 
-Usually we want to trace what happens there too. That's why TinyTracer has the option `FOLLOW_SHELLCODES` enabled (see [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini)).
+Usually we want to trace what happens there too. We can configure it with the parameter `FOLLOW_SHELLCODES` (see [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini)).
+
+
+This parameter is an enum.
+
+value | description
+--- | --- | 
+ 0 | disabled: trace only the main target module
+ 1 | follow only the first shellcode called from the main module
+ 2 | follow also the shellcodes called recursively from the the original shellcode
+ 3 | follow any shellcodes
+
+
+By default, TinyTracer comes with this option enabled at the lowest level (1):
 
 `
 FOLLOW_SHELLCODES=1
 `
 
-If this option is enabled at the lowest level (1), only the first shellcode called from the traced PE is followed. If you want to go deeper, and follow them recursively, change the option to 2.
+It means only the first shellcode called from the traced PE is followed. If you want to go deeper, and follow them recursively, change the option to 2.
 
-`
-FOLLOW_SHELLCODES=2
-`
 
-Option 3 enables tracing all shellcodes, no matter if they were called from the traced PE, or from some other.
+The maximal option (3) enables tracing all shellcodes, no matter if they were called from the traced PE, or from any other.
 
 `
 FOLLOW_SHELLCODES=3
-`
-
-In some cases you may want to disable it, then just change the value to 0.
-
-`
-FOLLOW_SHELLCODES=0
 `
 
 ## Example
