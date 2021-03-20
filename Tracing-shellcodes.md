@@ -1,21 +1,21 @@
 By default, Tiny Tracer traces the main executable. However, sometimes the main executable (especially if it is a malware or a protected application) may allocate additional memory pages and unpack there some code.
 
-Usually we want to trace what happens there too. That's why TinyTracer has the option `FOLLOW_SHELLCODES` enabled (see [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat)).
+Usually we want to trace what happens there too. That's why TinyTracer has the option `FOLLOW_SHELLCODES` enabled (see [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini)).
 
 `
-set FOLLOW_SHELLCODES=1
+FOLLOW_SHELLCODES=1
 `
 
 By default, only the first shellcode called from the traced PE is followed. If you want to go deeper, and follow them recursively, change the option to 2.
 
 `
-set FOLLOW_SHELLCODES=2
+FOLLOW_SHELLCODES=2
 `
 
 In some cases you may want to disable it, then just change the value to 0.
 
 `
-set FOLLOW_SHELLCODES=0
+FOLLOW_SHELLCODES=0
 `
 
 ## Example
