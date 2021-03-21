@@ -52,9 +52,9 @@ Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.ht
 
 ### `LOG_SECTIONS_TRANSITIONS`
 
-Log the offsets where the execution switches between one section and another of traced module.
+Log the offsets where the execution switches between one section of the traced module and another.
 
-Example - fragment of the log made with this section **enabled**:
+Example - fragment of the log made with this option **enabled**:
 
 ```
 1b41d;called: C:\Windows\SysWOW64\kernel32.dll.HeapDestroy
