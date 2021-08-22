@@ -36,6 +36,10 @@ set WATCH_BEFORE=%PIN_TOOLS_DIR%\params.txt
 
 *Currently TinyTracer allows you to watch up to 10 parameters per function*.
 
+The watched functions are listed at the beginning of tracer's execution:
+
+![](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/watched_params.png)
+
 ### Results
 
 The logger can display a parameter in one of the formats:
