@@ -67,3 +67,8 @@ The script should be run from a commandline, and provided two parameters:
 + a path to the module (within the given process) that we want to trace
 + a target PID
 
+Example:
+
+```console
+C:\pin\source\tools\tiny_tracer\install32_64>pin_attach.bat "C:\Users\tester\Desktop\test_app.exe" 8924
+```
