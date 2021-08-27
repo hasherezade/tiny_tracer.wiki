@@ -60,7 +60,7 @@ ecdc;kernel32.GetProcAddress
 
 655d;kernel32.CreateFileW
 	Arg[0] = ptr 0x006d0e3e -> L"C:\Users\tester\Desktop\demo.exe"
-	Arg[1] = 0x80000000
+	Arg[1] = 0x80000000 = 2147483648
 	Arg[2] = 0x00000001 = 1
 	Arg[3] = 0
 	Arg[4] = 0x00000003 = 3
