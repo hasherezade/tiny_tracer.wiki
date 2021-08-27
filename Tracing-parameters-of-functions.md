@@ -72,5 +72,4 @@ ecdc;kernel32.GetProcAddress
 	Arg[2] = ptr 0x0058ee24 -> U"C:\Windows\System32"
 	Arg[3] = ptr 0x0058ee2c -> U"C:\Windows\system32\"
 	Arg[4] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"
-
 ```
