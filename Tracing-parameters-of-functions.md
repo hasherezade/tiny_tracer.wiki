@@ -43,25 +43,34 @@ The watched functions are listed at the beginning of tracer's execution:
 ### Results
 
 The logger can display a parameter in one of the formats:
-- ASCII string (i.e. `Arg[1] = "FlsAlloc"`)
-- Wide string (i.e. `Arg[1] = L"{7790769C-0471-11d2-AF11-00C04FA35D02}"`)
+- ASCII string (i.e. `Arg[1] =ptr 0x006d9fe8 -> "FlsAlloc"`)
+- Wide string (i.e. `Arg[1] = ptr 0x0058ee24 -> L"{7790769C-0471-11d2-AF11-00C04FA35D02}"`)
+- [`UNICODE_STRING`](https://docs.microsoft.com/en-us/windows/win32/api/subauth/ns-subauth-unicode_string) (i.e. `Arg[1] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"`)
 - constant (i.e. `Arg[0] = 0x0000016c`)
-- pointer (i.e. `Arg[0] = ptr 0x76480000` )
+- pointer, with a hexdump of a defined length (i.e. `Arg[0] = ptr 0x0058ee50 -> {\x00\x00\x00\x00\x01\x00\x00\x00}`)
 
 Detection of which of the formats should be applied happens automatically.
 
 Sample results:
 
 ```
-40521;kernel32.GetProcAddress
-	Arg[0] = ptr 0x76480000
-	Arg[1] = "FlsAlloc"
+ecdc;kernel32.GetProcAddress
+	Arg[0] = ptr 0x74a10000 -> {MZ\x90\x00\x03\x00\x00\x00}
+	Arg[1] = ptr 0x0039a670 -> "FlsSetValue"
 
-40534;kernel32.GetProcAddress
-	Arg[0] = ptr 0x76480000
-	Arg[1] = "FlsFree"
+655d;kernel32.CreateFileW
+	Arg[0] = ptr 0x006d0e3e -> L"C:\Users\tester\Desktop\demo.exe"
+	Arg[1] = 0x80000000
+	Arg[2] = 0x00000001 = 1
+	Arg[3] = 0
+	Arg[4] = 0x00000003 = 3
+	Arg[5] = 0x00000080 = 128
 
-40547;kernel32.GetProcAddress
-	Arg[0] = ptr 0x76480000
-	Arg[1] = "FlsGetValue"
+69de;ntdll.RtlCreateProcessParametersEx
+	Arg[0] = ptr 0x0058ee50 -> {\x00\x00\x00\x00\x01\x00\x00\x00}
+	Arg[1] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"
+	Arg[2] = ptr 0x0058ee24 -> U"C:\Windows\System32"
+	Arg[3] = ptr 0x0058ee2c -> U"C:\Windows\system32\"
+	Arg[4] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"
+
 ```
