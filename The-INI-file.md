@@ -85,7 +85,7 @@ Log the offsets where the execution switches between one shellcode and another.
 
 ### `HEXDUMP_SIZE`
 
-How long will be the hexdump printed after the pointer (while tracing parameters).
+How long will be the hexdump printed after the pointer (while [tracing parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)).
 
 Example - a hexdump of the length 8:
 
