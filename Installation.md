@@ -58,3 +58,12 @@ If the setup was correct, running the executable with PIN will cause a similar i
 As the execution progress, the log will be saved in a file with a `.tag` extension.
 
 For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
+
+# Attaching to an existing process
+
+Running the application via Pin is possible with the help of the installed menu. However, sometimes we may need to attach to already running application. It can be done with the help of the script [`pin_attach.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/pin_attach.bat).
+
+The script should be run from a commandline, and provided two parameters:
++ a path to the module (within the given process) that we want to trace
++ a target PID
+
