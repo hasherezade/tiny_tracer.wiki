@@ -82,3 +82,13 @@ a3f70;called: C:\Windows\SysWOW64\kernel32.dll.ExitProcess
 ### `LOG_SHELLCODES_TRANSITIONS`
 
 Log the offsets where the execution switches between one shellcode and another.
+
+### `HEXDUMP_SIZE`
+
+How long will be the hexdump printed after the pointer (while tracing parameters).
+
+Example - a hexdump of the length 8:
+
+```
+Arg[0] = ptr 0x76fb0000 -> {MZ\x90\x00\x03\x00\x00\x00}
+```
