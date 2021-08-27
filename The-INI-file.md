@@ -13,6 +13,7 @@ FOLLOW_SHELLCODES=1
 TRACE_RDTSC=False
 LOG_SECTIONS_TRANSITIONS=True
 LOG_SHELLCODES_TRANSITIONS=True
+HEXDUMP_SIZE=8
 ```
 
 You may change the default path to your INI file by editing the variable `SETTINGS_FILE` in [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
