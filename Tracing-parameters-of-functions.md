@@ -47,7 +47,7 @@ The logger can display a parameter in one of the formats:
 - Wide string (i.e. `Arg[1] = ptr 0x0058ee24 -> L"{7790769C-0471-11d2-AF11-00C04FA35D02}"`)
 - [`UNICODE_STRING`](https://docs.microsoft.com/en-us/windows/win32/api/subauth/ns-subauth-unicode_string) (i.e. `Arg[1] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"`)
 - constant (i.e. `Arg[0] = 0x0000016c`)
-- pointer, with a hexdump of a defined length (i.e. `Arg[0] = ptr 0x0058ee50 -> {\x00\x00\x00\x00\x01\x00\x00\x00}`)
+- pointer, with a hexdump of a [defined length](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#hexdump_size) (i.e. `Arg[0] = ptr 0x0058ee50 -> {\x00\x00\x00\x00\x01\x00\x00\x00}`)
 
 Detection of which of the formats should be applied happens automatically.
 
