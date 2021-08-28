@@ -69,6 +69,6 @@ The script should be run from a commandline, and provided two parameters:
 
 Example:
 
-```console
+```cmd
 C:\pin\source\tools\tiny_tracer\install32_64>pin_attach.bat "C:\Users\tester\Desktop\test_app.exe" 8924
 ```
