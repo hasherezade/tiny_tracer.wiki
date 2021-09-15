@@ -7,4 +7,4 @@ Welcome to the tiny_tracer wiki!
 + [How to enable/disable tracing **shellcodes**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
 + [How to trace **parameters** of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)
 + [Using the **TAGs** with disassemblers and debuggers](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers)
-
++ [Video tutorials](https://github.com/hasherezade/tiny_tracer/wiki/Video-tutorials)
