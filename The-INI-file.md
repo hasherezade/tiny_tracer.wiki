@@ -94,3 +94,12 @@ Example - a hexdump of the length 8:
 ```
 Arg[0] = ptr 0x76fb0000 -> {MZ\x90\x00\x03\x00\x00\x00}
 ```
+
+### `HOOK_SLEEP`
+
+Enable `NtDelayExecution` hook, which allows you to change the slept time.
+
+### `SLEEP_TIME`
+
+The sleep time in miliseconds. This value will be used as a sleep time in all the Sleep related functions (which call `NtDelayExecution`), if `HOOK_SLEEP` is enabled.
+ 
