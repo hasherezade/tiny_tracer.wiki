@@ -101,5 +101,5 @@ Enable `NtDelayExecution` hook, which allows you to change the slept time.
 
 ### `SLEEP_TIME`
 
-The sleep time in miliseconds. This value will be used as a sleep time in all the Sleep related functions (which call `NtDelayExecution`), if `HOOK_SLEEP` is enabled.
+The sleep time in miliseconds. This value will be used in all the Sleep related functions (which call `NtDelayExecution`), if `HOOK_SLEEP` is enabled.
  
