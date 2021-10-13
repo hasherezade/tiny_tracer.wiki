@@ -18,6 +18,13 @@ rem The exports that you want to call from a dll, in format: [name1];[name2] or 
 set DLL_EXPORTS=""
 ```
 
+For example, if I want to run an export named `ServiceMain` I need to set:
+
+```bat
+rem The exports that you want to call from a dll, in format: [name1];[name2] or [#ordinal1];[#ordinal2]
+set DLL_EXPORTS="ServiceMain"
+```
+
 After editing the `run_me.bat` you can run your DLL from the context menu, and the specific exports will be called after the `DllMain`. 
 
 Remember to revert the changes in the file after use.
