@@ -1,6 +1,8 @@
 ## Tracing a standalone DLL
 
-After the complete [installation](https://github.com/hasherezade/tiny_tracer/wiki/Installation) Tiny Tracer allows you to trace EXE files as well as DLL files, simply by choosing an option from the context menu.
+After the complete [installation](https://github.com/hasherezade/tiny_tracer/wiki/Installation) Tiny Tracer allows you to trace EXE files as well as DLL files, simply by choosing an option from the context menu:
+
+![PIN in the context menu](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/run_with_pin.png)
 
 If you choose to trace a DLL, it is being loaded and run by an app that is set in [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) - variable `DLL_LOAD`. By default it is an app [dll_load](https://github.com/hasherezade/pe_utils/tree/master/dll_load) that is a part of the package.
 
