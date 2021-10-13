@@ -35,7 +35,7 @@ Remember to revert the changes in the file after use.
 Sometimes, you may want to trace not the calls made by the executable that you run, but those made by one of the DLLs loaded within.
 TinyTracer allows you to choose explicitly the module that you want to trace.
 
-You can change it by editing the option (`TRACED_MODULE`) in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
+You can change it by editing the option ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/d4f0eca48a33cc0ae3fbc2665b7a98a2fa85b4bd/install32_64/run_me.bat#L34)) in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
 
 You will see the line:
 
