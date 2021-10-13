@@ -11,7 +11,7 @@ The PE that was selected from the menu is also the one that is set as a traced m
 ### Calling specific exports
 
 If you run the DLL by the Tiny Tracer context menu, by default, its `DllMain` will be called. 
-If you wish to run specific exports, you may set them in the [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/d4f0eca48a33cc0ae3fbc2665b7a98a2fa85b4bd/install32_64/run_me.bat#L70):
+If you wish to run specific exports, you may set them in the [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/d4f0eca48a33cc0ae3fbc2665b7a98a2fa85b4bd/install32_64/run_me.bat#L67):
 
 ```bat
 rem The exports that you want to call from a dll, in format: [name1];[name2] or [#ordinal1];[#ordinal2]
