@@ -15,3 +15,6 @@ Such calls are also common in obfuscated code. The address where the execution i
 
 This can make the execution very difficult to follow - especially static analysis.
 
+In order to help resolving this problem, Tiny Tracer allows to log the addresses that has been called indirectly within the traced application.
+This feature can be enabled in the [INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#log_indirect_calls)
+
