@@ -38,7 +38,7 @@ After [loading the TAG file into a disassembler](https://github.com/hasherezade/
 ```asm
 CALL DWORD PTR [EAX + 4] ;to: c79fb0 [c70000 + 9fb0]
 ```
-If we load the executable in IDA, at the same base as it was used during the tracing`*`, the resolved addresses will become clickable and easy to follow.
+If we load the executable into IDA, at the same base as it was used during the tracing`*`, the resolved addresses will become clickable and easy to follow.
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/show_indirect.png)
 
