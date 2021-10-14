@@ -20,4 +20,23 @@ This feature can be enabled in the [INI file](https://github.com/hasherezade/tin
 
 The RVA from where the call was performed is added to the TAG file, which can be loaded into other analysis tools.
 
+Format:
+```
+<RVA>;to: <VA of the called function> [<Module Load Base> + <RVA of the called function>]
+```
+
+Example:
+```
+24875;to: c970c7 [c70000 + 270c7]
+2487d;to: c79fb0 [c70000 + 9fb0]
+24896;to: c970c7 [c70000 + 270c7]
+2489e;to: c79fb0 [c70000 + 9fb0]
+```
+
+Result:
+```asm
+CALL DWORD PTR [EAX + 4] ;to: c79fb0 [c70000 + 9fb0]
+```
+
+
 
