@@ -103,3 +103,6 @@ Enable `NtDelayExecution` hook, which allows you to change the slept time.
 
 The sleep time in milliseconds. This value will be used in all the Sleep related functions (which call `NtDelayExecution`), if `HOOK_SLEEP` is enabled.
  
+### `LOG_INDIRECT_CALLS`
+
+Allows to log indirect calls (and jumps) to local functions.
