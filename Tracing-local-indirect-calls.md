@@ -15,7 +15,7 @@ CALL EAX
 
 The presence of such calls make the execution very difficult to follow - especially if we want to do static analysis.
 
-In order to help resolving this problem, Tiny Tracer allows to log the addresses of local functions that has been called indirectly.
+In order to help resolving this problem, Tiny Tracer allows to log the addresses of local functions that have been called indirectly.
 This feature can be enabled in the [INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#log_indirect_calls).
 
 The RVA from where the call was performed is added to the TAG file, which can be loaded into other analysis tools.
