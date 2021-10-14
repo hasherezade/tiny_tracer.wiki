@@ -1,4 +1,4 @@
-Sometimes calls to local functions are performed in indirect way: using dynamically retrieved address rather than a hardcoded one.
+Sometimes calls to local functions are performed in indirect way: using a dynamically retrieved address rather than a hardcoded one.
 
 For example:
 
