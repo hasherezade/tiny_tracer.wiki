@@ -33,7 +33,7 @@ Example:
 2489e;to: c79fb0 [c70000 + 9fb0]
 ```
 
-After loading the TAG file into a disassembler, the view gets enriched with the target addresses:
+After [loading the TAG file into a disassembler](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers), the view gets enriched with the target addresses:
 
 ```asm
 CALL DWORD PTR [EAX + 4] ;to: c79fb0 [c70000 + 9fb0]
