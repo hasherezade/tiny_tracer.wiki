@@ -106,4 +106,4 @@ The sleep time in milliseconds. This value will be used in all the Sleep related
  
 ### `LOG_INDIRECT_CALLS`
 
-Allows to log indirect calls (and jumps) to local functions.
+Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls).
