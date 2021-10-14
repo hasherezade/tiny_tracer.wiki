@@ -9,11 +9,11 @@ CALL DWORD PTR [EAX + 8]
 CALL EAX
 ```
 
-This may happen if the called function is virtual. 
++ This may happen if the called function is virtual. 
 
-Such calls are also common in obfuscated code. The address where the execution is redirected may be calculated at runtime, using some additionally obfuscated functions.
++ Such calls are also common in obfuscated code. The address where the execution is redirected may be calculated at runtime, using some additionally obfuscated functions.
 
-This can make the execution very difficult to follow - especially if we want to do static analysis.
+The presence of such calls make the execution very difficult to follow - especially if we want to do static analysis.
 
 In order to help resolving this problem, Tiny Tracer allows to log the addresses of local functions that has been called indirectly.
 This feature can be enabled in the [INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#log_indirect_calls).
