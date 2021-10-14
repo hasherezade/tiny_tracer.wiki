@@ -11,7 +11,7 @@ CALL EAX
 
 + This may happen if the called function is virtual. 
 
-+ Such calls are also common in obfuscated code. The address where the execution is redirected may be calculated at runtime, using some additionally obfuscated functions.
++ Such calls are also common in obfuscated code. The address where the execution is redirected to may be calculated at runtime, using some additionally obfuscated functions.
 
 The presence of such calls make the execution very difficult to follow - especially if we want to do static analysis.
 
