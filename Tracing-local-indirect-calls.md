@@ -18,7 +18,7 @@ The presence of such calls make the execution very difficult to follow - especia
 In order to help resolving this problem, Tiny Tracer allows to log the addresses of local functions that have been called indirectly.
 This feature can be enabled in the [INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#log_indirect_calls): by setting `LOG_INDIRECT_CALLS` to `True`.
 
-The RVA from where the call was performed is added to the TAG file, which can be loaded into other analysis tools.
+When this type of tracing is enabled, the RVA from where the indirect call/jump was performed is added to the TAG file.
 
 Format:
 ```
