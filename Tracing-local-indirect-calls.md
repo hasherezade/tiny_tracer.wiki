@@ -42,6 +42,6 @@ If we load the executable in IDA, at the same base as it was used during the tra
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/show_indirect.png)
 
-> *- loading at arbitrary chosen base is possible if we select the option `Manual load` in IDA's load window
+> *- loading at arbitrary base is possible if we select the option `Manual load` in IDA's load window
 
 
