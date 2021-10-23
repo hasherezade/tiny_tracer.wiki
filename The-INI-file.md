@@ -98,7 +98,11 @@ Arg[0] = ptr 0x76fb0000 -> {MZ\x90\x00\x03\x00\x00\x00}
 
 ### `HOOK_SLEEP`
 
-Enable `NtDelayExecution` hook, which allows you to change the slept time.
+Enable `NtDelayExecution` hook, which allows you to change the slept time. In order to enable, set:
+
+```ini
+HOOK_SLEEP=True
+```
 
 ### `SLEEP_TIME`
 
