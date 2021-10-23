@@ -15,4 +15,4 @@ rem The arguments that you want to pass to the run executable
 set EXE_ARGS="Test123"
 ```
 
-Will run *every* traced executable with the commandline argument `Test123`.
+...will run *every* traced executable with the commandline argument `Test123`.
