@@ -1,11 +1,12 @@
 Sometimes you may want to trace an executable that needs some specific commandline arguments.
 
-Currently, you can set them in the Tiny Tracer by modifying the [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
+Currently, you can set them in the Tiny Tracer by modifying the [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat). Find the following line:
 
 ```bat
 rem The arguments that you want to pass to the run executable
 set EXE_ARGS=""
 ```
+...and modify the variable `EXE_ARGS`.
 
 For example, setting:
 
