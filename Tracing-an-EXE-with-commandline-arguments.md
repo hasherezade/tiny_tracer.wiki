@@ -17,7 +17,7 @@ set EXE_ARGS="Test123"
 
 ...will run *every* traced executable with the commandline argument `Test123`.
 
-After this modification, you can run your executable as usual, with the help of Tiny Tracer's context menu:
+After this modification, you can run your executable as usual, with the help of Tiny Tracer's context menu - specific arguments will be added automatically:
 
 ![PIN in the context menu](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/run_with_pin.png)
 
