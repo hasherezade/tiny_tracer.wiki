@@ -9,7 +9,7 @@ To compile Tiny Tracer, you need:
 + [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.21)
   + If you need to use Pin < 3.19, use [`TinyTracer.old.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer.old.vcxproj) - works for Pin: 3.16 - 3.18
 
-*NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows < 8, try to compile it with Pin 3.19 (or below).*
+*NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
 
 # How to compile
 
