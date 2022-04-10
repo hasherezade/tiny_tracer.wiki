@@ -126,7 +126,7 @@ The script is can be copied to any directories of your choice.
 In order to make PIN tracing available from any directory, you can add a symbolic link to your local `bin` directory:
 
 ```bash
-ln -s /home/tester/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
+ln -s $HOME/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
 ```
 Example of tracing:
 
@@ -151,3 +151,6 @@ Hello World!
 ```
 
 As the execution progress, the log will be saved in a file with a `.tag` extension.
+
+You can enable/disable features by editing [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini) and [`parameters.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt), located in `PIN_CONFIGS_DIR` that is by default defined as `$HOME/pin/source/tools/tiny_tracer/install32_64/`.
+
