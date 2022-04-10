@@ -4,10 +4,24 @@ Tracing syscalls can be enabled in [TinyTracer.ini](https://github.com/hashereza
 TRACE_SYSCALL=True
 ```
 
-Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions), by editing `params.txt`.
+### Enabling syscall parameters watch
+
+Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)
+
+In order to enable this option, you need to:
+
+1. Create a list of functions that you want to watch, in the following format:
+
+```
+<SYSCALL>;[syscal number];[params_count]
+```
+
 
 Example:
 ```txt
 <SYSCALL>;0x36;4
 <SYSCALL>;0x20;2
 ```
+
+2. Append it to the same file that is used to [watch parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions), i.e. `params.txt`.
+
