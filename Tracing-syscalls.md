@@ -1,6 +1,6 @@
 Tracing syscalls can be enabled in [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file), by setting:
 
-```
+```ini
 TRACE_SYSCALL=True
 ```
 
