@@ -150,4 +150,4 @@ See file ./demo.tag for analysis results
 Hello World!
 ```
 
-
+As the execution progress, the log will be saved in a file with a `.tag` extension.
