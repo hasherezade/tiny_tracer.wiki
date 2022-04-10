@@ -9,7 +9,7 @@ In order to enable this option, you need to:
 1. Create a list of functions that you want to watch, in the following format:
 
 ```
-[dll_name];[func_name];[params_count]
+[module_name];[func_name];[params_count]
 ```
 
 For example:
