@@ -117,6 +117,17 @@ obj-intel64/TinyTracer.so
 obj-ia32/TinyTracer.so
 ```
 
+## How to install
+
 Now you can run your applications via TinyTracer using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/tiny_runner.sh). If you didn't change the recommended path, the script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
+
+The script is can be copied to any directories of your choice.
+
+In order to make PIN tracing available from any directory, you can add a symbolic link to your local `bin` directory. 
+
+Example:
+```bash
+ln -s /home/tester/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
+```
 
 
