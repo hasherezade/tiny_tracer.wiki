@@ -117,3 +117,6 @@ obj-intel64/TinyTracer.so
 obj-ia32/TinyTracer.so
 ```
 
+Now you can run your applications via TinyTracer using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/tiny_runner.sh). If you didn't change the recommended path, the script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
+
+
