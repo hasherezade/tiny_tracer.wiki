@@ -23,5 +23,5 @@ Example:
 <SYSCALL>;0x20;2
 ```
 
-2. Append it to the same file that is used to [watch parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions), i.e. `params.txt`.
+2. Append it to the same file that is used to [watch parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions), i.e. [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt).
 
