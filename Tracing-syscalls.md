@@ -6,7 +6,7 @@ TRACE_SYSCALL=True
 
 ### Enabling syscall parameters watch
 
-Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)
+Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
 
 In order to enable this option, you need to:
 
