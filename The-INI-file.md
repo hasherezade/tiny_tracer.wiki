@@ -19,7 +19,9 @@ SLEEP_TIME=10
 LOG_INDIRECT_CALLS=True
 ```
 
-You may change the default path to your INI file by editing the variable `SETTINGS_FILE` in [run_me.bat](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
+You may change the default path to your INI file by editing the variable `SETTINGS_FILE`:
++ On Windows: in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat).
++ On Linux: in [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/tiny_runner.sh) 
 
 Example:
 
