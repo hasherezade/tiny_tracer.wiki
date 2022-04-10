@@ -132,6 +132,8 @@ Example of tracing:
 
 ```bash
 ~/Desktop/pin_tests$ tiny_runner.sh ./demo
+```
+```
 Linux runner for Tiny Tracer
 Usage: <target_app> [target_module*]
 *-optional; default: target app's main module
