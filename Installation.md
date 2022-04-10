@@ -64,6 +64,8 @@ As the execution progress, the log will be saved in a file with a `.tag` extensi
 
 For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
 
+You can enable/disable features by editing [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/TinyTracer.ini) and [`parameters.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt), located in the `install32_64` directory.
+
 ## Attaching to an existing process
 
 Running the application via Pin is possible with the help of the installed menu. However, sometimes we may need to attach to already running application. It can be done with the help of the script [`pin_attach.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/pin_attach.bat).
