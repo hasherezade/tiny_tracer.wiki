@@ -64,6 +64,10 @@ Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.ht
 
 *By default, TinyTracer tries to bypass the anti-tracing check based on RDTSC, yet it does not log the occurrence of this instruction, in order to avoid possible noise.*
 
+### `TRACE_SYSCALL`
+
+Enable tracing syscalls. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls).
+
 ### `LOG_SECTIONS_TRANSITIONS`
 
 Log the offsets where the execution switches between one section of the traced module and another.
