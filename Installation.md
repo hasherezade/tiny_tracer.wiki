@@ -145,7 +145,7 @@ The app is 64 bit.
 Watch 5 functions
 Watch 0 syscalls
 ===============================================
-This application is instrumented by TinyTracer v.2.1
+This application is instrumented by TinyTracer v.2.2
 Tracing module: demo
 See file ./demo.tag for analysis results
 ===============================================
