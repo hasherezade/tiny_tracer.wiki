@@ -4,14 +4,16 @@ Tiny Tracer is a PIN tool, it means in order to run it you need Intel PIN platfo
 
 Intel PIN is available for free [here](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads). PIN's license does not allow for distribution of the tools in a compiled form, that's why you need to compile them from the sources.
 
+# On Windows
+
 To compile Tiny Tracer, you need:
-+ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
-+ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.21)
++ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.22)
   + If you need to use Pin < 3.19, use [`TinyTracer.old.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer.old.vcxproj) - works for Pin: 3.16 - 3.18
++ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
 
 *NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
 
-# How to compile
+## How to compile
 
 Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`:
 
@@ -39,7 +41,7 @@ The script will move both versions of the compiled DLL into the installation dir
 
 ![TinyTracer DLLs copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/dlls_copied.png)
 
-# How to install
+## How to install
 
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
 If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
@@ -62,7 +64,7 @@ As the execution progress, the log will be saved in a file with a `.tag` extensi
 
 For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
 
-# Attaching to an existing process
+## Attaching to an existing process
 
 Running the application via Pin is possible with the help of the installed menu. However, sometimes we may need to attach to already running application. It can be done with the help of the script [`pin_attach.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/pin_attach.bat).
 
@@ -75,3 +77,31 @@ Example:
 ```cmd
 C:\pin\source\tools\tiny_tracer\install32_64>pin_attach.bat "C:\Users\tester\Desktop\test_app.exe" 8924
 ```
+
+# On Linux
+
+To compile Tiny Tracer, you need:
++ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.22)
+
+
+## How to compile
+
+Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `$HOME/pin`.
+
+```bash
+cd $HOME/pin
+~/pin$ ls
+doc  extras  ia32  intel64  licensing  pin  pin.log  pin.sig  pintool.log  README  source
+```
+
+Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `/source/tools`. For the default configuration to work, the root directory of TinyTracer should be: `tiny_tracer`.
+
+```bash
+~/pin/source/tools/tiny_tracer$ ls
+FuncWatch.cpp  makefile.rules  move_dlls.bat    ProcessInfo.h  tiny_runner.sh          TraceLog.cpp
+FuncWatch.h    make_linux.sh   obj-ia32         README.md      TinyTracer.cpp          TraceLog.h
+install32_64   ModuleInfo.cpp  obj-intel64      Settings.cpp   TinyTracer.old.vcxproj  Util.cpp
+makefile       ModuleInfo.h    ProcessInfo.cpp  Settings.h     TinyTracer.vcxproj      Util.h
+```
+In order to automatically build both 32 and 64 bit version, you can use the script [`make_linux.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/make_linux.sh).
+
