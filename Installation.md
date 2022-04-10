@@ -123,11 +123,28 @@ Now you can run your applications via TinyTracer using [`tiny_runner.sh`](https:
 
 The script is can be copied to any directories of your choice.
 
-In order to make PIN tracing available from any directory, you can add a symbolic link to your local `bin` directory. 
+In order to make PIN tracing available from any directory, you can add a symbolic link to your local `bin` directory:
 
-Example:
 ```bash
 ln -s /home/tester/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
 ```
+Example of tracing:
 
+```bash
+~/Desktop/pin_tests$ tiny_runner.sh ./demo
+Linux runner for Tiny Tracer
+Usage: <target_app> [target_module*]
+*-optional; default: target app's main module
+Traced App: ./demo
+Traced Module Name: demo
+The app is 64 bit.
+Watch 5 functions
+Watch 0 syscalls
+===============================================
+This application is instrumented by TinyTracer v.2.1
+Tracing module: demo
+See file ./demo.tag for analysis results
+===============================================
+Hello World!
+```
 
