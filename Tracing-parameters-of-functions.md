@@ -20,7 +20,7 @@ kernel32;LoadLibraryA;1
 KERNEL32;GetProcAddress;2
 ```
 
-*TinyTracer comes with a default list: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
+*TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
 
 2. Save this list into a file.
 
