@@ -125,7 +125,7 @@ Now you can run your applications via TinyTracer using [`tiny_runner.sh`](https:
 
 The script contains absolute paths to all the components, so it can be copied to any directories of your choice.
 
-In order to make PIN tracing available from any directory, you can add a symbolic link to your local `bin` directory:
+In order to make PIN tracing available from any directory (without the need of copying the script), you can add a symbolic link to your local `bin` directory:
 
 ```bash
 ln -s $HOME/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
