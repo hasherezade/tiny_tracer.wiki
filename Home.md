@@ -8,5 +8,6 @@ Welcome to the tiny_tracer wiki!
 + [How to enable/disable tracing **shellcodes**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
 + [How to trace **indirect local calls**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls)
 + [How to trace **parameters** of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)
++ [How to trace **syscalls** and their parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
 + [Using the **TAGs** with disassemblers and debuggers](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers)
 + [Video tutorials](https://github.com/hasherezade/tiny_tracer/wiki/Video-tutorials) 🎬 
