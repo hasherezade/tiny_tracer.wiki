@@ -104,4 +104,16 @@ install32_64   ModuleInfo.cpp  obj-intel64      Settings.cpp   TinyTracer.old.vc
 makefile       ModuleInfo.h    ProcessInfo.cpp  Settings.h     TinyTracer.vcxproj      Util.h
 ```
 In order to automatically build both 32 and 64 bit version, you can use the script [`make_linux.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/make_linux.sh).
+```bash
+~/pin/source/tools/tiny_tracer$ ./make_linux.sh 
+```
+
+If the compilation was successful, two output directories have been created: `obj-intel64` and `obj-ia32`. Make sure that each of them contains `TinyTracer.so`
+
+```bash
+~/pin/source/tools/tiny_tracer$ ls obj-intel64/TinyTracer.so 
+obj-intel64/TinyTracer.so
+~/pin/source/tools/tiny_tracer$ ls obj-ia32/TinyTracer.so 
+obj-ia32/TinyTracer.so
+```
 
