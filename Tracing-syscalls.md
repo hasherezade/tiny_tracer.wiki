@@ -10,7 +10,7 @@ Tracing parameters of selected syscalls can be enabled similarly to [tracing par
 
 In order to enable this option, you need to:
 
-1. Create a list of functions that you want to watch, in the following format:
+1. Create a list of syscalls that you want to watch, in the following format:
 
 ```
 <SYSCALL>;[syscal number];[params_count]
