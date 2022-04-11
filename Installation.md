@@ -103,10 +103,10 @@ Once you have your PIN unpacked, you need to clone/copy the sources of tiny trac
 
 ```bash
 ~/pin/source/tools/tiny_tracer$ ls
-FuncWatch.cpp  makefile.rules  move_dlls.bat    ProcessInfo.h  tiny_runner.sh          TraceLog.cpp
-FuncWatch.h    make_linux.sh   obj-ia32         README.md      TinyTracer.cpp          TraceLog.h
-install32_64   ModuleInfo.cpp  obj-intel64      Settings.cpp   TinyTracer.old.vcxproj  Util.cpp
-makefile       ModuleInfo.h    ProcessInfo.cpp  Settings.h     TinyTracer.vcxproj      Util.h
+FuncWatch.cpp  makefile.rules  move_dlls.bat    Settings.cpp            TinyTracer.vcxproj  Util.h
+FuncWatch.h    make_linux.sh   ProcessInfo.cpp  Settings.h              TraceLog.cpp
+install32_64   ModuleInfo.cpp  ProcessInfo.h    TinyTracer.cpp          TraceLog.h
+makefile       ModuleInfo.h    README.md        TinyTracer.old.vcxproj  Util.cpp
 ```
 In order to automatically build both 32 and 64 bit version, you can use the script [`make_linux.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/make_linux.sh).
 ```bash
