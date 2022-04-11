@@ -96,7 +96,7 @@ Once you downloaded the PIN platform, you need to unpack it to your destination 
 ```bash
 cd $HOME/pin
 ~/pin$ ls
-doc  extras  ia32  intel64  licensing  pin  pin.log  pin.sig  pintool.log  README  source
+doc  extras  ia32  intel64  licensing  pin  pin.sig  README  source
 ```
 
 Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `/source/tools`. For the default configuration to work, the root directory of TinyTracer should be: `tiny_tracer`.
