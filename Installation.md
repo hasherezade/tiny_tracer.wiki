@@ -84,6 +84,7 @@ C:\pin\source\tools\tiny_tracer\install32_64>pin_attach.bat "C:\Users\tester\Des
 
 To compile Tiny Tracer, you need:
 + [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.22)
++ `g++`, `make`
 
 
 ## How to compile
