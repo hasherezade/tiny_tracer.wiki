@@ -44,7 +44,7 @@ The watched functions are listed at the beginning of tracer's execution:
 ### Results
 
 The logger can display a parameter in one of the formats:
-- ASCII string (i.e. `Arg[1] =ptr 0x006d9fe8 -> "FlsAlloc"`)
+- ASCII string (i.e. `Arg[1] = ptr 0x006d9fe8 -> "FlsAlloc"`)
 - Wide string (i.e. `Arg[1] = ptr 0x0058ee24 -> L"{7790769C-0471-11d2-AF11-00C04FA35D02}"`)
 - [`UNICODE_STRING`](https://docs.microsoft.com/en-us/windows/win32/api/subauth/ns-subauth-unicode_string) (i.e. `Arg[1] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"`)
 - constant (i.e. `Arg[0] = 0x0000016c`)
