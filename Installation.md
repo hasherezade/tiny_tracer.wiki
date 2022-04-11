@@ -56,6 +56,8 @@ As a result you should see the additional option `Run with PIN (Tiny Tracer)`:
 
 ![PIN in the context menu](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/run_with_pin.png)
 
+### Demo
+
 If the setup was correct, running the executable with PIN will cause a similar info to show up:
 
 ![tracing](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tracing.png)
@@ -131,6 +133,14 @@ In order to make PIN tracing available from any directory (without the need of c
 ```bash
 ln -s $HOME/pin/source/tools/tiny_tracer/tiny_runner.sh ~/bin/tiny_runner.sh
 ```
+
+Optionally, you can also create a link to the directory with `tiny_tracer` configuration, to have an easy access to them. For example:
+
+```bash
+ln -s $HOME/pin/source/tools/tiny_tracer/install32_64/ $HOME/Desktop/install32_64
+```
+### Demo
+
 Example of tracing:
 
 ```bash
