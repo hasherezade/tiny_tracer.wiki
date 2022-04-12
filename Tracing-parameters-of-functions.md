@@ -14,13 +14,20 @@ In order to enable this option, you need to:
 
 For example:
 
+_Windows¹:_
+
 ```
 Kernel32;LoadLibraryW;1
 kernel32;LoadLibraryA;1
 KERNEL32;GetProcAddress;2
 ```
 
-*TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
+_Linux:_
+```
+libc.so;_IO_puts;1
+```
+
+*¹ TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
 
 2. Save this list into a file.
 
