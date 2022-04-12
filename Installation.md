@@ -114,7 +114,7 @@ In order to automatically build both 32 and 64 bit version, and place them in th
 ~/pin/source/tools/tiny_tracer$ ./make_linux.sh 
 ```
 
-If the compilation was successful, two output directories have been created: `obj-intel64` and `obj-ia32`. Each of them should contain `TinyTracer.so`. The script will automatically copy each version of Tiny Tracer into `install32_64` directory, under the names, appropriately, `TinyTracer32.so` and `TinyTracer64.so`.
+If the compilation was successful, two output directories have been created: `obj-intel64` and `obj-ia32`. Each of them should contain `TinyTracer.so`. The script will automatically copy each version of TinyTracer into `install32_64` directory, under the names, appropriately, `TinyTracer32.so` and `TinyTracer64.so`.
  
 If everything went fine, the script will finish its execution with printing:
 
@@ -127,7 +127,7 @@ If everything went fine, the script will finish its execution with printing:
 
 ## How to install
 
-Assuming that you build TinyTracer with `make_linux.sh` and you have both components in place, now you can trace applications using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). If you didn't change the recommended path, this script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
+Assuming that you built TinyTracer with `make_linux.sh` and you have both components in place, now you can trace applications using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). If you didn't change the recommended path, this script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
 
 The script contains absolute paths to all the components, so it can be copied to any directories of your choice.
 
