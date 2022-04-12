@@ -125,11 +125,9 @@ If everything went fine, the script will finish its execution with printing:
 [+] 32 bit install ok.
 ```
 
-
-
 ## How to install
 
-Now you can run your applications via TinyTracer using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). If you didn't change the recommended path, the script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
+Assuming that you build TinyTracer with `make_linux.sh` and you have both components in place, now you can trace applications using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). If you didn't change the recommended path, this script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
 
 The script contains absolute paths to all the components, so it can be copied to any directories of your choice.
 
