@@ -30,7 +30,7 @@ rem The ini file specifying the settings of the tracer
 set SETTINGS_FILE=%PIN_TOOLS_DIR%\TinyTracer.ini
 ```
 
-+ On Linux: in [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/tiny_runner.sh). 
++ On Linux: in [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). 
 
 Example:
 
