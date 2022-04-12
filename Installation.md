@@ -108,19 +108,24 @@ FuncWatch.h    make_linux.sh   ProcessInfo.cpp  Settings.h              TraceLog
 install32_64   ModuleInfo.cpp  ProcessInfo.h    TinyTracer.cpp          TraceLog.h
 makefile       ModuleInfo.h    README.md        TinyTracer.old.vcxproj  Util.cpp
 ```
-In order to automatically build both 32 and 64 bit version, you can use the script [`make_linux.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/make_linux.sh).
+In order to automatically build both 32 and 64 bit version, and place them in the required directory (`install32_64` ), you can use the script [`make_linux.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/make_linux.sh):
+
 ```bash
 ~/pin/source/tools/tiny_tracer$ ./make_linux.sh 
 ```
 
-If the compilation was successful, two output directories have been created: `obj-intel64` and `obj-ia32`. Make sure that each of them contains `TinyTracer.so`
+If the compilation was successful, two output directories have been created: `obj-intel64` and `obj-ia32`. Each of them should contain `TinyTracer.so`. The script will automatically copy each version of Tiny Tracer into `install32_64` directory, under the names, appropriately, `TinyTracer32.so` and `TinyTracer64.so`.
+ 
+If everything went fine, the script will finish its execution with printing:
 
 ```bash
-~/pin/source/tools/tiny_tracer$ ls obj-intel64/TinyTracer.so 
-obj-intel64/TinyTracer.so
-~/pin/source/tools/tiny_tracer$ ls obj-ia32/TinyTracer.so 
-obj-ia32/TinyTracer.so
+[+] 64 bit build ok.
+[+] 64 bit install ok.
+[+] 32 bit build ok.
+[+] 32 bit install ok.
 ```
+
+
 
 ## How to install
 
