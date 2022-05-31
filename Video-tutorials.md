@@ -1,5 +1,7 @@
 You can see the Tiny Tracer in action in some video tutorials (sorted from the newest to the oldest):
 
++ [From Zero to Hero - Advanced Usage of Tiny_Tracer tracing APT29](https://www.youtube.com/watch?v=C3Yt5O92Sr8) - by DuMp-GuY TrIcKsTeR
+
 + [Installing TinyTracer on Windows 10](https://youtu.be/iTtRoxO48kQ) 
 
 + [Reversing encoded shellcode [IDA debugging, tiny_tracer, structures_applying]](https://www.youtube.com/watch?v=9pE70YfeNaI) - by DuMp-GuY TrIcKsTeR
