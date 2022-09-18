@@ -48,7 +48,7 @@ Step 2:
 
 You need to use a [tag_converter](https://github.com/hasherezade/tag_converter) to create a script that will populate your view with the collected tags:
 
-✔ [Read more](https://github.com/hasherezade/tag_converter/wiki/Loading-tags-into-x64dbg)
+✔ Check: [hasherezade/tag_converter](https://github.com/hasherezade/tag_converter/wiki/Loading-tags-into-x64dbg)
 
 Example - a tag loaded into x64dbg:
 
@@ -56,8 +56,10 @@ Example - a tag loaded into x64dbg:
 
 ## Ghidra
 
-✔ [Read more](https://github.com/Dump-GUY/ghidra_scripts)
+✔ Check: [Dump-GUY/ghidra_scripts](https://github.com/Dump-GUY/ghidra_scripts)
+
+✔ Check: [zxgio/ghidra_tag_importer](https://github.com/zxgio/ghidra_tag_importer)
 
 ## Cutter
 
-✔ [Read more](https://github.com/Dump-GUY/tiny_tracer_tag_to_cutter)
+✔ Check: [Dump-GUY/tiny_tracer_tag_to_cutter](https://github.com/Dump-GUY/tiny_tracer_tag_to_cutter)
