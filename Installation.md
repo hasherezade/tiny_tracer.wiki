@@ -7,8 +7,9 @@ Intel PIN is available for free [here](https://software.intel.com/en-us/articles
 # On Windows
 
 To compile Tiny Tracer, you need:
-+ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.25)
++ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.26)
   + If you need to use Pin < 3.19, use [`TinyTracer_Pin3.18.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.18.vcxproj) - works for Pin: 3.16 - 3.18
+  + If you need to use Pin < 3.26, use [`TinyTracer_Pin3.25.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.25.vcxproj) - works for Pin: 3.19 - 3.25
 + [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
 
 *NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
