@@ -4,6 +4,12 @@ Tracing syscalls can be enabled in [TinyTracer.ini](https://github.com/hashereza
 TRACE_SYSCALL=True
 ```
 
+analogously, it can be disabled by:
+
+```ini
+TRACE_SYSCALL=False
+```
+
 ### Enabling syscall parameters watch
 
 Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
