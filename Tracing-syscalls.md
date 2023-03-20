@@ -31,3 +31,34 @@ Example:
 
 2. Append it to the same file that is used to [watch parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions), i.e. [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt).
 
+Note, that if the syscalls table is loaded, syscalls parameters can also be traced by the corresponding function's name. 
+
+Example:
+
+_params.txt_
+
+```
+ntdll;NtSetInformationThread;4
+<SYSCALL>;0x19;4
+```
+
+Fragment of the tracelog generated with the above settings:
+
+```
+[...]
+7605;SYSCALL:0xd(NtSetInformationThread)
+NtSetInformationThread:
+	Arg[0] = 0xfffffffffffffffe = 18446744073709551614
+	Arg[1] = 0x0000000000000011 = 17
+	Arg[2] = 0
+	Arg[3] = 0
+
+75c1;SYSCALL:0x19(NtQueryInformationProcess)
+SYSCALL:0x19:
+	Arg[0] = 0xffffffffffffffff = 18446744073709551615
+	Arg[1] = 0x0000000000000007 = 7
+	Arg[2] = ptr 0x000000f6befcf690 -> {\x00\x00\x00\x00\x00\x00\x00\x00}
+	Arg[3] = 0x0000000000000004 = 4
+[...]
+```
+
