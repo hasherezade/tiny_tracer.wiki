@@ -12,7 +12,7 @@ TRACE_SYSCALL=False
 
 ### Syscalls Table
 
-Syscalls Table allows to map syscall ID to the corresponding function's name. Thanks to this feature, we get the results in more human-readable form. Tiny Tracer is shipped with a helper tool `syscall_extract.exe` that allows to automatically generate the syscalls table for a current Windows version.
+Syscalls Table allows to map syscall ID to the corresponding function's name. Thanks to this feature, we get the results in more human-readable form. Tiny Tracer is shipped with a helper tool [`syscall_extract.exe`](https://github.com/hasherezade/pe_utils/tree/master/syscall_extractor) that allows to automatically generate the syscalls table for a current Windows version.
 This tool is automatically called by `run_me.bat` at the beginning of tracing. The relevant fragment:
 
 https://github.com/hasherezade/tiny_tracer/blob/461c5ce8978cf9d6c521c9a993124d108d7a209b/install32_64/run_me.bat#L60
