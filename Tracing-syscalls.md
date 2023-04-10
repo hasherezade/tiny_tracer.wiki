@@ -78,4 +78,7 @@ SYSCALL:0x19:
 	Arg[3] = 0x0000000000000004 = 4
 [...]
 ```
+### Demo
+
++ https://hshrzd.wordpress.com/2023/03/30/magniber-ransomware-analysis/
 
