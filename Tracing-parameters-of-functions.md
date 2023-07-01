@@ -81,3 +81,8 @@ ecdc;kernel32.GetProcAddress
 	Arg[3] = ptr 0x0058ee2c -> U"C:\Windows\system32\"
 	Arg[4] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"
 ```
+
+### Helpers
+
+For automatic generation of `params.txt` basing on the executable's Import Table, try: 
++ https://github.com/YoavLevi/IAT-Tracer
