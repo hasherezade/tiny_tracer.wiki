@@ -119,6 +119,7 @@ Example - a hexdump of the length 8:
 ```
 Arg[0] = ptr 0x76fb0000 -> {MZ\x90\x00\x03\x00\x00\x00}
 ```
+Printable characters are dumped as literals, while non-printable, in form: `\x{hex:ASCII value}`.
 
 ### `HOOK_SLEEP`
 
