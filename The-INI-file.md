@@ -146,8 +146,8 @@ Log occurrences of selected AntiDebug techniques. The occurrences are tagged wit
 3dcccb;kernel32.LocalAlloc
 3db8e6;[ANTIDEBUG] --> PEB!BeingDebugged accessed
 3dcc56;ntdll.ZwQueryInformationProcess
-3dcc58;[ANTIDEBUG] --> ^ ntdll!NtQueryInformationProcess (ProcessDebugPort) https://anti-debug.checkpoint.com/techniques/debug-flags.html#using-win32-api-ntqueryinformationprocess-processdebugport
+3dcc58;[ANTIDEBUG] --> ^ ntdll!NtQueryInformationProcess (ProcessDebugPort);https://anti-debug.checkpoint.com/techniques/debug-flags.html#using-win32-api-ntqueryinformationprocess-processdebugport
 3df7e2;ntdll.ZwQueryInformationProcess
-3df7e4;[ANTIDEBUG] --> ^ ntdll!NtQueryInformationProcess (ProcessDebugObjectHandle) https://anti-debug.checkpoint.com/techniques/debug-flags.html#using-win32-api-ntqueryinformationprocess-processdebugobjecthandle
+3df7e4;[ANTIDEBUG] --> ^ ntdll!NtQueryInformationProcess (ProcessDebugObjectHandle);https://anti-debug.checkpoint.com/techniques/debug-flags.html#using-win32-api-ntqueryinformationprocess-processdebugobjecthandle
 3dcccb;ntdll.NtSetInformationThread
 ```
