@@ -3,7 +3,7 @@ We can do it by defining a list of such functions in [`excluded.txt`](https://gi
 
 The exclusions need to be defined in the following format (`;` is the delimiter):
 ```
-{module};{function}
+[module_name];[func_name]
 ```
 
 Example:
