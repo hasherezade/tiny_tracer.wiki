@@ -58,3 +58,4 @@ The tracelog:
 82c4c;kernel32.LoadLibraryExW
 82da7;kernelbase.FlsAlloc
 ```
+The entries corresponding to the `GetProcAddress` are now excluded from the tracelog.
