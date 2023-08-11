@@ -1,6 +1,6 @@
 In some cases, we want to filter out specific functions from tracing, in order to reduce the noise. We can do it by defining a list of excluded functions. 
 
-By default, this list is expected to be in [install32_64/excluded.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt). The default path can be changed in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat), by editing:
+By default, this list is expected to be in [install32_64/excluded.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt). The default path can be changed in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) (Winows) or [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh) (Linux), by editing analogous lines:
 
 ```bat
 rem List of functions that will be excluded from logging
