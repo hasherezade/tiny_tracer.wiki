@@ -41,7 +41,7 @@ GetProcAddress:
 
 2. We exclude function GetProcAddress from tracing.
 
-excluded.txt:
+`excluded.txt`:
 
 ```
 kernel32;GetProcAddress
