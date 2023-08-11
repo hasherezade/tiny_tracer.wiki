@@ -6,18 +6,24 @@ Some settings can be configured with the help of INI file. The default version o
 ENABLE_SHORT_LOGGING=True
 FOLLOW_SHELLCODES=1
 ;FOLLOW_SHELLCODES:
-; 0 :trace only the main target module
+; 0 : trace only the main target module
 ; 1 : follow only the first shellcode called from the main module
 ; 2 : follow also the shellcodes called recursively from the the original shellcode
 ; 3 : follow any shellcodes
 TRACE_RDTSC=False
-TRACE_SYSCALL=False
+TRACE_INT=True
+TRACE_SYSCALL=True
 LOG_SECTIONS_TRANSITIONS=True
 LOG_SHELLCODES_TRANSITIONS=True
 HEXDUMP_SIZE=8
 HOOK_SLEEP=False
 SLEEP_TIME=10
-LOG_INDIRECT_CALLS=True
+; ANTIDEBUG:
+; 0 : Disabled
+; 1 : Standard
+; 2 : Deep (may lead to some false positives)
+; 3 : Deeper
+ANTIDEBUG=0
 ```
 
 You may change the default path to your INI file by editing the variable `SETTINGS_FILE`:
@@ -63,6 +69,10 @@ Allows to enable various degrees of shellcode tracing. More details explained [h
 Log occurrences of the [RDTSC](https://c9x.me/x86/html/file_module_x86_id_278.html) instruction (which is often used to detect that process is being watched/debugged).
 
 *By default, TinyTracer tries to bypass the anti-tracing check based on RDTSC, yet it does not log the occurrence of this instruction, in order to avoid possible noise.*
+
+### `TRACE_INT`
+
+Log occurrences of interrupts.
 
 ### `TRACE_SYSCALL`
 
@@ -125,3 +135,7 @@ The sleep time in milliseconds. This value will be used in all the Sleep related
 ### `LOG_INDIRECT_CALLS`
 
 Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls).
+
+### `ANTIDEBUG`
+
+Log occurrences of selected AntiDebug techniques.
