@@ -12,7 +12,7 @@ Example:
 kernelbase;InitializeCriticalSectionEx
 ```
 
-If the function is excluded, the call to it will not be listed in the `.tag` file. Also, the parameters of the function will not be dumped (even if it was defined in `params.txt`).
+If the function is excluded, the call to it will not be listed in the `.tag` file. Also, the parameters of the function will not be dumped (even if it was defined in [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)).
 
 ##  Demo
 
