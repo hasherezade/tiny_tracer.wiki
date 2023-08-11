@@ -1,5 +1,11 @@
-In some cases, we want to exclude specific functions from tracing, in order to reduce the noise.
-We can do it by defining a list of such functions in [`excluded.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt).
+In some cases, we want to exclude specific functions from tracing, in order to reduce the noise. We can do it by defining a list of excluded functions. 
+
+By default, this list is expected to be in [install32_64/excluded.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt). The default path can be changed in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat), by editing:
+
+```bat
+rem List of functions that will be excluded from logging
+set EXCLUDED_FUNC=%PIN_TOOLS_DIR%\excluded.txt
+```
 
 The exclusions need to be defined in the following format (`;` is the delimiter):
 ```
