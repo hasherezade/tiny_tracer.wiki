@@ -151,3 +151,5 @@ Log occurrences of selected AntiDebug techniques. The occurrences are tagged wit
 3df7e4;[ANTIDEBUG] --> ^ ntdll!NtQueryInformationProcess (ProcessDebugObjectHandle);https://anti-debug.checkpoint.com/techniques/debug-flags.html#using-win32-api-ntqueryinformationprocess-processdebugobjecthandle
 3dcccb;ntdll.NtSetInformationThread
 ```
+
+When run in this mode, tracer will also attempt to autoremove the Trap Flag.
