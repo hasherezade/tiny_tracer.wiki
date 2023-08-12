@@ -123,6 +123,8 @@ Printable characters are dumped as literals, while non-printable, in form: `\x{h
 
 ### `HOOK_SLEEP`
 
+_WARNING: This feature is currently implemented for Windows only_
+
 Enable `NtDelayExecution` hook, which allows you to change the slept time. In order to enable, set:
 
 ```ini
