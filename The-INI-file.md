@@ -139,6 +139,8 @@ Allows to log indirect calls (and jumps) to local functions. More information [h
 
 ### `ANTIDEBUG`
 
+_WARNING: This feature is currently implemented for Windows only_
+
 Log occurrences of selected AntiDebug techniques. The occurrences are tagged with `[ANTIDEBUG]` label. May contain links to materials describing a corresponding technique. Example:
 
 ```
