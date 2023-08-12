@@ -156,4 +156,4 @@ Log occurrences of selected AntiDebug techniques. The occurrences are tagged wit
 3dcccb;ntdll.NtSetInformationThread
 ```
 
-When run in this mode, tracer will also attempt to autoremove the Trap Flag.
+When run in this mode, tracer will also attempt to autoremove the Trap Flag (to bypass the technique that interrupts the tracing).
