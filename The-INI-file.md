@@ -4,6 +4,7 @@ Some settings can be configured with the help of INI file. The default version o
 
 ```ini
 ENABLE_SHORT_LOGGING=True
+USE_DEBUG_SYMBOLS=False
 FOLLOW_SHELLCODES=1
 ;FOLLOW_SHELLCODES:
 ; 0 : trace only the main target module
@@ -18,12 +19,12 @@ LOG_SHELLCODES_TRANSITIONS=True
 HEXDUMP_SIZE=8
 HOOK_SLEEP=False
 SLEEP_TIME=10
-; ANTIDEBUG:
+; ANTIDEBUG: (Windows only)
 ; 0 : Disabled
 ; 1 : Standard
 ; 2 : Deep (may lead to some false positives)
-; 3 : Deeper
 ANTIDEBUG=0
+ANTIVM=0
 ```
 
 You may change the default path to your INI file by editing the variable `SETTINGS_FILE`:
