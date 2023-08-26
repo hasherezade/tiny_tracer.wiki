@@ -168,7 +168,7 @@ When run in this mode, tracer will also attempt to autoremove the Trap Flag (to 
 Supported options:
 
 | Value  | Meaning  |
-| ------ |:--------:|
+| ------ |:---------|
 | 0      | Disabled |
 | 1      | Standard |
 | 2      | Deep (may lead to some false positives) |
@@ -191,7 +191,7 @@ baa0;msvcrt.wcsstr
 Supported options:
 
 | Value  | Meaning  |
-| ------ |:--------:|
+| ------ |:---------|
 | 0      | Disabled |
 | 1      | Standard |
 
