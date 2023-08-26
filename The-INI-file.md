@@ -176,7 +176,15 @@ Supported options:
 
 _WARNING: This feature is currently implemented for Windows only_
 
-Log occurrences of selected AntiVM techniques. The occurrences are tagged with `[ANTIVM]` label. May contain links to materials describing a corresponding technique.
+Log occurrences of selected AntiVM techniques. The occurrences are tagged with `[ANTIVM]` label. May contain links to materials describing a corresponding technique. Example:
+
+```
+3002;fastprox.[??0CWbemGuidToClassMap@@QEAA@XZ+700]*
+305f;fastprox.[?GetInstanceObject@CWbemObjectArrayPacket@@AEAAJAEAVCWbemObjectPacket@@PEAPEAUIWbemClassObject@@AEAVCWbemClassCache@@@Z+550]*
+3d21;fastprox.?Get@CWbemObject@@UEAAJPEBGJPEAUtagVARIANT@@PEAJ2@Z
+3d23;[ANTIVM] --> ^ WMI query - device ID;https://evasions.checkpoint.com/techniques/wmi.html#generic-wmi-queries
+baa0;msvcrt.wcsstr
+```
 
 Supported options:
 
