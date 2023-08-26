@@ -162,3 +162,12 @@ Log occurrences of selected AntiDebug techniques. The occurrences are tagged wit
 ```
 
 When run in this mode, tracer will also attempt to autoremove the Trap Flag (to bypass the technique that interrupts the tracing).
+
+### `ANTIVM`
+
+
+_WARNING: This feature is currently implemented for Windows only_
+
+Log occurrences of selected AntiVM techniques. The occurrences are tagged with `[ANTIVM]` label. May contain links to materials describing a corresponding technique.
+
+_This feature is a work in progress. Currently it only supports few techniques based on WMI query._
