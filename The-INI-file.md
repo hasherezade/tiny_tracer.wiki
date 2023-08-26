@@ -63,7 +63,7 @@ Otherwise only the DLL name is logged:
 
 ### `USE_DEBUG_SYMBOLS`
 
-This option accepts boolean values. In case if it is **disabled**, the functions names are resolved basing on the module's exports table. If enabled, debug symbols will be used (if accessible).
+This option accepts boolean values. In case if it is **disabled**, the functions names are resolved basing on the module's exports table only. If enabled, debug symbols will be used (if accessible).
 
 ### `FOLLOW_SHELLCODES`
 
