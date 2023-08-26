@@ -61,6 +61,10 @@ Otherwise only the DLL name is logged:
 4934b;kernel32.dll.GetProcAddress
 ```
 
+### `USE_DEBUG_SYMBOLS`
+
+This option accepts boolean values. In case if it is **disabled**, the functions names are resolved basing on the DLL exports table. If enabled, debug symbols will be used (if accessible).
+
 ### `FOLLOW_SHELLCODES`
 
 Allows to enable various degrees of shellcode tracing. More details explained [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
