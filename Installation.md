@@ -11,7 +11,7 @@ To compile Tiny Tracer, you need:
   + If you need to use Pin >= 3.26, use [`TinyTracer.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer.vcxproj) - default
   + If you need to use Pin < 3.26, use [`TinyTracer_Pin3.25.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.25.vcxproj) - works for Pin: 3.19 - 3.25
   + If you need to use Pin < 3.19, use [`TinyTracer_Pin3.18.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.18.vcxproj) - works for Pin: 3.16 - 3.18
-+ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012, but lower than 2022. You can get the last supported version (VS 2019) [here](https://download.visualstudio.microsoft.com/download/pr/e84651e1-d13a-4bd2-a658-f47a1011ffd1/e17f0d85d70dc9f1e437a78a90dcfc527befe3dc11644e02435bdfe8fd51da27/vs_Community.exe).
++ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
 
 *NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
 
