@@ -34,6 +34,6 @@ It is now possible to set breakpoints in Pin tool.
 Use "Go" command (F5) to proceed.
 ```
 
-As the line states at this point we can already set the breakpoints that will be further hit.
+As the line states at this point we can already set the breakpoints that will be further hit. We do it on the Tiny Tracer source that we have previously opened (it needs to be the same instance of Visual Studio).
 After doing so, we press F5 (or, click "Continue") and the application will resume. The breakpoints that we set on Tiny Tracer source will be triggered, and we can watch their execution context.
 
