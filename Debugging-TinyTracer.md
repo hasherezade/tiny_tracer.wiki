@@ -23,17 +23,18 @@ set EXE_CMD=%PIN_DIR%\pin.exe -pause_tool 30 -t %PINTOOL% -m "%TRACED_MODULE%" -
 
 Now we are ready to run our traced application, and attach the Visual Studio Debugger to it.
 
-Let's open the source to TinyTracer in Visual Studio, and get ready.
+Let's open the source to TinyTracer project in Visual Studio, and get ready.
 
 Now we can run an executable that we want to trace. Let's do it in the usual way, using the context menu. Since we modified the run script, the tracing won't start immediately, but wait the specified time.
 
-This is the time to connect the Visual Studio Debugger. From the "Debug" menu we select "Attach to Process", and choose our traced application. The debugger attached, and we should see a new window, "Output". We will see there various logs. It should contain the line:
+This is the time to connect the Visual Studio Debugger. We should do it from the same Visual Studio instance where we opened the source. From the "Debug" menu we select "Attach to Process", and choose our traced application. The debugger attached, and we should see a new window, "Output". We will see there various logs. It should contain the line:
 ```
 [name of our target exe] : Loaded 'C:\pin\source\tools\tiny_tracer\install32_64\TinyTracer32.dll'. Symbols loaded.
 It is now possible to set breakpoints in Pin tool.
 Use "Go" command (F5) to proceed.
 ```
 
-As the line states at this point we can already set the breakpoints that will be further hit. We do it on the Tiny Tracer source that we have previously opened (it needs to be the same instance of Visual Studio).
-After doing so, we press F5 (or, click "Continue") and the application will resume. The breakpoints that we set on Tiny Tracer source will be triggered, and we can watch their execution context.
+As the line states at this point we can already set the breakpoints that will be further hit. We do it on the Tiny Tracer source that we have previously opened.
+
+After setting the breakpoints, we press F5 (or, click "Continue") and the application will resume. The breakpoints that we set on Tiny Tracer source will be triggered, and we can watch their execution context.
 
