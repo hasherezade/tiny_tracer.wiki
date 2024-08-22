@@ -25,7 +25,7 @@ Now we are ready to run our traced application, and attach the Visual Studio Deb
 
 Let's open the source to TinyTracer project in Visual Studio, and get ready.
 
-Now we can run an executable that we want to trace. Let's do it in the usual way, using the context menu. Since we modified the run script, the tracing won't start immediately, but wait the specified time.
+Now we can run an executable that we want to trace. Let's do it in the usual way, using [the context menu](https://github.com/hasherezade/tiny_tracer/wiki/Installation#how-to-install). Since we modified the run script, the tracing won't start immediately, but wait the specified time.
 
 This is the time to connect the Visual Studio Debugger. We should do it from the same Visual Studio instance where we opened the source. From the "Debug" menu we select "Attach to Process", and choose our traced application. The debugger attached, and we should see a new window, "Output". We will see there various logs. It should contain the line:
 ```
