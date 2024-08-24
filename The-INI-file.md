@@ -161,8 +161,12 @@ HOOK_SLEEP=True
 
 ### `SLEEP_TIME`
 
-The sleep time in milliseconds. This value will be used in all the Sleep related functions (which call `NtDelayExecution`), if `HOOK_SLEEP` is enabled.
- 
+Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will be used by all the Sleep related functions (which call `NtDelayExecution`) if the sleep is hooked .
+
+### `STOP_OFFSET_TIME`
+
+Wait time in seconds. If the list of stop offsets is defined, this option specifies for how long an execution should pause on a single offset. 
+
 ### `LOG_INDIRECT_CALLS`
 
 Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls).
