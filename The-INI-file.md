@@ -161,7 +161,7 @@ HOOK_SLEEP=True
 
 ### `SLEEP_TIME`
 
-Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will be used by all the Sleep related functions (which call `NtDelayExecution`) if the sleep is hooked .
+Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will replace the original sleep time in all the hooked functions (which call `NtDelayExecution`).
 
 ### `STOP_OFFSET_TIME`
 
