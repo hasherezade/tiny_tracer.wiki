@@ -3,4 +3,38 @@ However, we may also use it to print disassembly of each executed instruction.
 
 Using this feature may slow down the tracing significantly, so it is advised to use it with moderation, only within limited ranges.
 
-It can be enabled by modifying [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop)
+It can be enabled by modifying [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop), and setting the range by editing DISASM_START and DISASM_STOP.
+
+
+The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
+
+_Example:_
+
+TinyTracer.ini (fragment):
+
+```
+...
+DISASM_START=10e4
+DISASM_STOP=0
+```
+Tracelog (fragment):
+```
+24f;section: [.text]
+1426;[.text] -> [.plt.sec]
+10e0;section: [.plt.sec]
+10e4;[0] bnd jmp qword ptr [rip+0x2ebd] # disasm start
+10e4;libc.so.puts
+142b;section: [.text]
+142b;[0] mov rax, 0xed7adb5afee109e7
+1435;[0] mov rdx, 0x8016895bec34971e
+143f;[0] mov qword ptr [rbp-0x40], rax
+1443;[0] mov qword ptr [rbp-0x38], rdx
+[...]
+
+```
+
+The disasm line is defined as:
+
+```
+[RVA];[[ThreadID]] [disasm line]
+```
