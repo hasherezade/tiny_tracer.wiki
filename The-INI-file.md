@@ -169,16 +169,20 @@ Wait time in seconds. If the list of stop offsets is defined, this option specif
 
 ### `DISASM_START`, `DISASM_STOP`
 
-DISASM_START and DISASM_STOP are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disasembly of all the instructions executed within the range.
+`DISASM_START` and `DISASM_STOP` are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disassembly of all the instructions executed within the range.
 
-The disasm line is defined as:
+The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
+
+_Example:_
+
+TinyTracer.ini (fragment):
 
 ```
-[RVA];[[ThreadID]] [disasm line]
+...
+DISASM_START=10e4
+DISASM_STOP=0
 ```
-
-Example:
-
+Tracelog (fragment):
 ```
 24f;section: [.text]
 1426;[.text] -> [.plt.sec]
@@ -190,11 +194,15 @@ Example:
 1435;[0] mov rdx, 0x8016895bec34971e
 143f;[0] mov qword ptr [rbp-0x40], rax
 1443;[0] mov qword ptr [rbp-0x38], rdx
-1447;[0] mov rax, 0x579f85e028cf5c23
 [...]
 
 ```
-The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the DISASM_STOP is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
+
+The disasm line is defined as:
+
+```
+[RVA];[[ThreadID]] [disasm line]
+```
 
 ### `LOG_INDIRECT_CALLS`
 
