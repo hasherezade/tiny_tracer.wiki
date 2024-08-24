@@ -253,7 +253,7 @@ _This feature is a work in progress._
 
 ### `EMULATE_SINGLE_STEP`
 
-Works if ANTIDEBUG is enabled. This flag defines how TinyTracer will behave if the TrapFlag was set.
+Works if ANTIDEBUG is enabled. Defines how TinyTracer will behave if the TrapFlag was set.
 
 | Value  | Meaning  |
 | ------ |:---------|
