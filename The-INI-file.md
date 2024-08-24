@@ -167,6 +167,29 @@ Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will 
 
 Wait time in seconds. If the list of stop offsets is defined, this option specifies for how long an execution should pause on a single offset. 
 
+### `DISASM_START`, `DISASM_STOP`
+
+DISASM_START and DISASM_STOP are virtual offsets relative to the traced module (RVA). If they are defined, TinyTracer will produce the disasembly of all the executed instructions.
+
+Example:
+
+```
+24f;section: [.text]
+1426;[.text] -> [.plt.sec]
+10e0;section: [.plt.sec]
+10e4;[0] bnd jmp qword ptr [rip+0x2ebd] # disasm start
+10e4;libc.so.puts
+142b;section: [.text]
+142b;[0] mov rax, 0xed7adb5afee109e7
+1435;[0] mov rdx, 0x8016895bec34971e
+143f;[0] mov qword ptr [rbp-0x40], rax
+1443;[0] mov qword ptr [rbp-0x38], rdx
+1447;[0] mov rax, 0x579f85e028cf5c23
+[...]
+
+```
+The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the DISASM_STOP is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
+
 ### `LOG_INDIRECT_CALLS`
 
 Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls).
