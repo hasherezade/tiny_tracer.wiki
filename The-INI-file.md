@@ -171,6 +171,12 @@ Wait time in seconds. If the list of stop offsets is defined, this option specif
 
 DISASM_START and DISASM_STOP are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disasembly of all the instructions executed within the range.
 
+The disasm line is defined as:
+
+```
+[RVA];[[ThreadID]] [disasm line]
+```
+
 Example:
 
 ```
