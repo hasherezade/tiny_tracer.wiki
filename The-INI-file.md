@@ -253,7 +253,7 @@ _This feature is a work in progress._
 
 ### `EMULATE_HYPERV`
 
-_Works if ANTIVM is enabled._ By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to hide VM-related artifacts. However, if EMULATE_HYPERV is enabled, it will instead emulate a machine with HyperV enabled (modify the CPUID to impersonate HyperV). This option may be helpful in bypassing VMProtect. It forces the VMProtect-stub to choose a different execution path, that may allow for easier bypass.
+_Works if ANTIVM is enabled._ By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to hide VM-related artifacts. However, if `EMULATE_HYPERV` is enabled, it will instead emulate a machine with HyperV enabled (modify the CPUID to impersonate HyperV). This option may be helpful in bypassing VMProtect. It forces the VMProtect-stub to choose a different execution path, that may allow for easier bypass.
 
 ### `EMULATE_SINGLE_STEP`
 
@@ -264,4 +264,4 @@ _Works if ANTIDEBUG is enabled._ Defines how TinyTracer will behave if the TrapF
 | True  | throw the SINGLE_STEP exception after the trap flag |
 | False | remove and ignore the trap flag (no exception) |
 
-Setting the EMULATE_SINGLE_STEP to False may help bypassing some variants of VMProtect.
+Setting the option `EMULATE_SINGLE_STEP` to False may help bypassing some variants of VMProtect.
