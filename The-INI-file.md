@@ -250,3 +250,12 @@ Supported options:
 | 1      | Standard |
 
 _This feature is a work in progress._
+
+### `EMULATE_SINGLE_STEP`
+
+Works if ANTIDEBUG is enabled. This flag defines how TinyTracer will behave if the TrapFlag was set.
+
+| Value  | Meaning  |
+| ------ |:---------|
+| True | throw the SINGLE_STEP exception after the trap flag |
+| False| remove and ignore the trap flag (no exception) |
