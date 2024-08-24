@@ -3,7 +3,7 @@ However, we may also use it to print disassembly of each executed instruction.
 
 Using this feature may slow down the tracing significantly, so it is advised to use it with moderation, only within limited ranges.
 
-It can be enabled by modifying [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop), and setting the range by editing DISASM_START and DISASM_STOP.
+It can be enabled by modifying [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop), and setting the range by editing `DISASM_START` and `DISASM_STOP`. Both offsets are relative to the traced module (RVA), and need to be given as hexadecimal numbers.
 
 
 The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
