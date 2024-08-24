@@ -172,38 +172,7 @@ Details described here: [Stop Offsets](https://github.com/hasherezade/tiny_trace
 
 `DISASM_START` and `DISASM_STOP` are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disassembly of all the instructions executed within the range.
 
-The disasm log will start when the DISASM_START is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit. If the DISASM_STOP is 0 (undefined) the disassembly will continue till the end of the execution.
-
-_Example:_
-
-TinyTracer.ini (fragment):
-
-```
-...
-DISASM_START=10e4
-DISASM_STOP=0
-```
-Tracelog (fragment):
-```
-24f;section: [.text]
-1426;[.text] -> [.plt.sec]
-10e0;section: [.plt.sec]
-10e4;[0] bnd jmp qword ptr [rip+0x2ebd] # disasm start
-10e4;libc.so.puts
-142b;section: [.text]
-142b;[0] mov rax, 0xed7adb5afee109e7
-1435;[0] mov rdx, 0x8016895bec34971e
-143f;[0] mov qword ptr [rbp-0x40], rax
-1443;[0] mov qword ptr [rbp-0x38], rdx
-[...]
-
-```
-
-The disasm line is defined as:
-
-```
-[RVA];[[ThreadID]] [disasm line]
-```
+Details described here: [Tracing with disasembly](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
 
 ### `LOG_INDIRECT_CALLS`
 
