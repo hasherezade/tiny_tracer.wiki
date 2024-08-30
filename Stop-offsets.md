@@ -6,7 +6,7 @@ A list of Stop Offsets can be defined in a file passed to TinyTracer. By default
 
 Stop offsets are defined as relative offsets within the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34) (RVA). We may also specify how many times execution should stop at particular offset (by default it is 0 - meaning infinite number of times).
 
-Example of the stop offsets list:
+Example of the stop offsets list (_stop_offsets.txt_):
 
 ```
 1451
