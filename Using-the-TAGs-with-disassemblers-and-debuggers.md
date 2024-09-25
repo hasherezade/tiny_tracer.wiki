@@ -44,6 +44,10 @@ Step 2:
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/pe-sieve/images/load_tags_ida2.png)
 
+## Binary Ninja
+
+You can load the tags into your IDA database with the help of [BN IFL plugin](https://github.com/leandrofroes/bn_ifl).
+
 ## x64dbg
 
 You need to use a [tag_converter](https://github.com/hasherezade/tag_converter) to create a script that will populate your view with the collected tags:
