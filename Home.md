@@ -2,6 +2,7 @@ Welcome to the tiny_tracer wiki!
 
 + [**Installation**](https://github.com/hasherezade/tiny_tracer/wiki/Installation)
 + [Changing **settings**: the INI file](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file)
++ [Attaching to the **running process**](https://github.com/hasherezade/tiny_tracer/wiki/Installation#attaching-to-an-existing-process)
 + [Tracing as **Administrator**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-as-Administrator)
 + [Tracing an EXE with specific **commandline arguments**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-an-EXE-with-commandline-arguments)
 + [Tracing **DLLs**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-DLLs)
