@@ -54,7 +54,8 @@ DISASM_CTX=True
 ; When in disasm mode: show the registers changed by every instruction
 ```
 
-With this option enabled, every logged disassembly line will be prepended with the line displaying the values of the changed registers.
+With this option enabled, every logged disassembly line will be prepended with the line displaying the context. At the start of the disasembly, the values of all registers (as well as the value at the top of the stack) will be dumped. Further on, only the registers that got changed are logged.
+
 Example:
 
 ```
