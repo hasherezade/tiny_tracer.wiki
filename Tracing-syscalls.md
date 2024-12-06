@@ -88,4 +88,19 @@ SYSCALL:0x19:
 
 Tiny Tracer allows also to trace syscalls that were called indirectly, by the method described i.e. [here](https://www.crow.rip/crows-nest/mal/dev/inject/syscalls/indirect-syscalls).
 
+Executed functions are logged along with the function that was used as a proxy. For example:
+
+```
+17caf8;kernel32.GetStartupInfoW
+1850;kernel32.GetModuleHandleA
+1ead;ntdll.[ZwResumeThread+12]* -> NtCreateSection
+```
+
+As we can read from the tracelog, the function `NtCreateSection` was called at RVA = `0x1ead`, by a jump to the end of `Nt`/`ZwResumeThread` function.
+
+![](../images/jump_middle.png)
+
+The role of this jump was just to execute the syscall that was passed via RAX:
+
+![](../images/syscall.png)
 
