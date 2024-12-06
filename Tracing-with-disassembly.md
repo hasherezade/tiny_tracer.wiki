@@ -86,3 +86,9 @@ Example:
 1792;[0] call 0x140007664
 
 ```
+
+In case of any changes in the EFLAGS register, we will see the value of the full register in binary, plus, the particular flags that has recently changed:
+
+```
+flags = b01000110 [ P=1 Z=1 I=1 ];
+```
