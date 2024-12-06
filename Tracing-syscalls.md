@@ -1,3 +1,5 @@
+# Tracing syscalls
+
 Tracing syscalls can be enabled in [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file), by setting:
 
 ```ini
@@ -10,7 +12,7 @@ analogously, it can be disabled by:
 TRACE_SYSCALL=False
 ```
 
-### Syscalls Table
+## Syscalls Table
 
 Syscalls Table allows to map syscall ID to the corresponding function's name. Thanks to this feature, we get the results in more human-readable form. Tiny Tracer is shipped with a helper tool [`syscall_extract.exe`](https://github.com/hasherezade/pe_utils/tree/master/syscall_extractor) that allows to automatically generate the syscalls table for a current Windows version.
 This tool is automatically called by `run_me.bat` at the beginning of tracing. The relevant fragment:
@@ -27,7 +29,7 @@ if NOT exist %SYSCALLS_TABLE% (
 ```
 
 
-### Enabling syscall parameters watch
+## Enabling syscall parameters watch
 
 Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
 
@@ -81,4 +83,9 @@ SYSCALL:0x19:
 ### Demo
 
 + https://hshrzd.wordpress.com/2023/03/30/magniber-ransomware-analysis/
+
+## Indirect syscalls
+
+Tiny Tracer allows also to trace syscalls that were called indirectly, by the method described i.e. [here](https://www.crow.rip/crows-nest/mal/dev/inject/syscalls/indirect-syscalls).
+
 
