@@ -87,8 +87,12 @@ Example:
 
 ```
 
-In case of any changes in the EFLAGS register, we will see the value of the full register in binary, plus, the particular flags that has recently changed:
+In case of any changes in the [EFLAGS register](http://www.c-jump.com/CIS77/ASM/Instructions/I77_0070_eflags_bits.htm), we will see the value of the full register in binary, plus, the particular flags that has recently changed.
+
+For example:
 
 ```
 flags = b01000110 [ P=1 Z=1 I=1 ];
 ```
+
+The content of the EFLAGS register is `01000110`.
