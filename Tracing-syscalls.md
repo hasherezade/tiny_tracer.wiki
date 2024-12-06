@@ -104,3 +104,41 @@ The role of this jump was just to execute the syscall that was passed via RAX:
 
 ![](images/syscall.png)
 
+We can trace the arguments of indirect syscalls just like any other syscalls, by listing them in the `params.txt` file.
+
+Example - `params.txt`:
+
+```
+<SYSCALL>;0x28;10
+ntdll;NtCreateSection;7
+```
+
+Result:
+```
+17cb7b;kernel32.SetUnhandledExceptionFilter
+17caf8;kernel32.GetStartupInfoW
+1850;kernel32.GetModuleHandleA
+1ead;ntdll.[ZwResumeThread+12]* -> NtCreateSection
+NtCreateSection:
+	Arg[0] = ptr 0x000000000014f3d8 -> {\x00\x00\x00\x00\x00\x00\x00\x00}
+	Arg[1] = 0x00000000000f001f = 983071
+	Arg[2] = 0
+	Arg[3] = ptr 0x000000000014f3c0 -> {\xf6\xee\x01\x00\x00\x00\x00\x00}
+	Arg[4] = 0x0000000000000040 = 64
+	Arg[5] = 0x0000000008000000 = 134217728
+	Arg[6] = 0
+
+1ead;ntdll.[ZwOpenProcessTokenEx+12]* -> NtMapViewOfSection
+SYSCALL:0x28:
+	Arg[0] = 0x00000000000001a8 = 424
+	Arg[1] = 0xffffffffffffffff = 18446744073709551615
+	Arg[2] = ptr 0x000000000014f3c8 -> {\x00\x00\x00\x00\x00\x00\x00\x00}
+	Arg[3] = 0
+	Arg[4] = 0
+	Arg[5] = 0
+	Arg[6] = ptr 0x000000000014f3a0 -> {\xf6\xee\x01\x00\x00\x00\x00\x00}
+	Arg[7] = 0x0000000000000002 = 2
+	Arg[8] = 0
+	Arg[9] = 0x0000000000000004 = 4
+
+```
