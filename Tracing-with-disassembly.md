@@ -12,10 +12,14 @@ _Example:_
 
 TinyTracer.ini (fragment):
 
-```
+```ini
 ...
 DISASM_START=10e4
+;DISASM_START (hex):
+; An RVA in the traced module from which the disasm should start
 DISASM_STOP=0
+;DISASM_STOP (hex):
+; An RVA in the traced module on which the disasm should end
 ```
 Tracelog (fragment):
 ```
@@ -37,4 +41,15 @@ The disasm line is defined as:
 
 ```
 [RVA];[[ThreadID]] [disasm line]
+```
+
+### Dumping the context
+
+Sometimes, in addition to traced instructions, we want to see what were the values of the registers at particular line. It can be added by enabling the option:
+
+```ini
+
+DISASM_CTX=False
+;DISASM_CTX:
+; When in disasm mode: show the registers changed by every instruction
 ```
