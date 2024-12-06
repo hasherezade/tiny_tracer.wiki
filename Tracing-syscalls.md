@@ -98,9 +98,9 @@ Executed functions are logged along with the function that was used as a proxy. 
 
 As we can read from the tracelog, the function `NtCreateSection` was called at RVA = `0x1ead`, by a jump to the end of `Nt`/`ZwResumeThread` function.
 
-![](../images/jump_middle.png)
+![](images/jump_middle.png)
 
 The role of this jump was just to execute the syscall that was passed via RAX:
 
-![](../images/syscall.png)
+![](images/syscall.png)
 
