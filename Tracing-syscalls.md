@@ -29,7 +29,7 @@ if NOT exist %SYSCALLS_TABLE% (
 ```
 
 
-## Enabling syscall parameters watch
+## Watching syscall parameters
 
 Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
 
