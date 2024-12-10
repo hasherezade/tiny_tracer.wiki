@@ -170,7 +170,7 @@ Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will 
 Wait time in seconds. If the list of stop offsets is defined, this option specifies for how long an execution should pause on a single offset.
 Details described here: [Stop Offsets](https://github.com/hasherezade/tiny_tracer/wiki/Stop-offsets) 
 
-### `DISASM_START`, `DISASM_STOP`
+### `DISASM_START`, `DISASM_STOP`, `DISASM_CTX`
 
 `DISASM_START` and `DISASM_STOP` are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disassembly of all the instructions executed within the range.
 
