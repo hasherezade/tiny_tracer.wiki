@@ -29,6 +29,9 @@ DISASM_START=0
 DISASM_STOP=0
 ;DISASM_STOP (hex):
 ; An RVA in the traced module on which the disasm should end
+DISASM_CTX=False
+;DISASM_CTX:
+; When in disasm mode: show the registers changed by every instruction
 ANTIDEBUG=0
 ;ANTIDEBUG: (Windows only)
 ; 0 : Disabled
@@ -45,7 +48,6 @@ EMULATE_SINGLE_STEP=True
 ;EMULATE_SINGLE_STEP:
 ; On True: when the trap flag was set, throw the SINGLE_STEP exception
 ; On False: the trap flag will be removed and ignored (no exception)
-
 ```
 
 You may change the default path to your INI file by editing the variable `SETTINGS_FILE`:
