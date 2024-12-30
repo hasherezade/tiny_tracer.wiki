@@ -11,6 +11,7 @@ FOLLOW_SHELLCODES=1
 ; 1 : follow only the first shellcode called from the main module
 ; 2 : follow also the shellcodes called recursively from the the original shellcode
 ; 3 : follow any shellcodes
+FOLLOW_CHILDPROCESSES=False
 TRACE_RDTSC=False
 TRACE_INT=False
 TRACE_SYSCALL=True
@@ -93,6 +94,10 @@ When **enabled**, debug symbols will be used (if accessible). In this mode, func
 ### `FOLLOW_SHELLCODES`
 
 Allows to enable various degrees of shellcode tracing. More details explained [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
+
+### `FOLLOW_CHILDPROCESSES`
+
+This option accepts boolean values. In case if the option is enabled, any child process that is created by the traced process will be traced too, with the same Pin commandline as the main process. The traced module will be the same as the traced module of the main process. The tracelog of each process will be created with appropriate PID.
 
 ### `TRACE_RDTSC`
 
