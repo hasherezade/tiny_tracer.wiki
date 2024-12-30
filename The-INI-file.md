@@ -97,7 +97,7 @@ Allows to enable various degrees of shellcode tracing. More details explained [h
 
 ### `FOLLOW_CHILDPROCESSES`
 
-This option accepts boolean values. In case if the option is enabled, any child process that is created by the traced process will be traced too, with the same Pin commandline as the main process. The traced module will be the same as the traced module of the main process. The tracelog of each process will be created with appropriate PID.
+This option accepts boolean values. In case if the option is enabled, any child process that is created by the traced process will be traced too, with the same Pin commandline as the main process. The traced module will be the same as the traced module of the initial process. The tracelog of each process will be created with appropriate PID, in the format `[module_name].[pid].tag`.
 
 ### `TRACE_RDTSC`
 
