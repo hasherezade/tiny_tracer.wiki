@@ -267,15 +267,11 @@ Log return value of selected functions ([details](https://github.com/hasherezade
 
 Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-arguments-modified-by-the-function)).
 
-### `PARSE_EXPORTS`
-
-_WARNING: This feature is currently implemented for Windows only_
+### `PARSE_EXPORTS` (Windows only)
 
 Load definitions of the exported functions by parsing the module file on the disk. This option may be helpful while tracing malware that obfuscate called APIs by corrupting export tables of modules in memory.
 
-### `VOLUME_ID`
-
-_WARNING: This feature is currently implemented for Windows only_
+### `VOLUME_ID` (Windows only)
 
 Allows to manually set `VolumeSerialNumber` that will be retrieved by functions such as [`GetVolumeInformationA`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationa)/[`GetVolumeInformationW`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationw).
 
