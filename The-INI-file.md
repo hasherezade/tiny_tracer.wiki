@@ -220,6 +220,8 @@ Supported options:
 | 1      | Standard |
 | 2      | Deep (may lead to some false positives) |
 
+When the Deep mode is enabled, tracer will also accelerate time retrieved by `GetTickCount`/`GetTickCount64`.
+
 ### `ANTIVM`
 
 
