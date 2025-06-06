@@ -95,6 +95,24 @@ You can enable tracking changes in the passed arguments, by setting the relevant
 ```
 FOLLOW_ARGS_RETURN=True
 ```
+Example of the function traced with arguments modifications:
+
+```
+265b6;kernel32.WideCharToMultiByte
+WideCharToMultiByte:
+	Arg[0] = 0
+	Arg[1] = 0
+	Arg[2] = ptr 0x000000342ed0f300 -> L"C:\pin\source\tools\tiny_tracer\install32_64\dll_load64.exe"
+	Arg[3] = 0x00000000ffffffff = 4294967295
+	Arg[4] = ptr 0x00007ff8a01de570 -> {\x00\x00\x00\x00\x00\x00\x00\x00}
+	Arg[5] = 0x0000003400000104 = 223338299652
+	Arg[6] = 0
+
+WideCharToMultiByte changed:
+	Arg[4] = ptr 0x00007ff8a01de570 -> "C:\pin\source\tools\tiny_tracer\install32_64\dll_load64.exe"
+
+```
+
 
 # Watching function returns
 
@@ -102,4 +120,15 @@ You can enable tracking values returned by the function, by setting the relevant
 
 ```
 LOG_RETURN_VALUE=True
+```
+Example of the function traced with a return value:
+
+```
+GetProcAddress:
+	Arg[0] = ptr 0x00007ff8ae9d0000 -> {MZ\x90\x00\x03\x00\x00\x00}
+	Arg[1] = ptr 0x00007ff8a01d1f40 -> "AreFileApisANSI"
+
+GetProcAddress returned:
+	ptr 0x00007ff8ae9f0f30 -> {H\xff%\x19-\x06\x00\xcc}
+
 ```
