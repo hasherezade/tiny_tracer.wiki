@@ -12,13 +12,18 @@ The compatible functions list can be generated from IDB, using [IDA_IFL plugin](
 
 **Example:**
 
-Traced module name: `SparkLauncher.dll`. Functions definitions name: `SparkLauncher.dll.func.csv`.
+Let say we want to trace the local function `decrypt_string`:
+
+![IDA view](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/decrypt_string_func.png)
+
+The module name is: `SparkLauncher.dll`, so first we need to create a file with definitions, named: `SparkLauncher.dll.func.csv`.
 Content:
 
 ```csv
 ce80,decrypt_string
 ```
 
+We follow the tracing [in a typical way](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-DLLs#tracing-a-standalone-dll).
 If the file exists in the expected location, it will be loaded automatically at the tracer start. You can notice how many functions were added by the initialization message printed by TinyTracer, for example:
 
 ```
