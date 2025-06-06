@@ -8,6 +8,7 @@ It must contain the list of functions defined as: the function RVA, and the cust
 ```
 [RVA],[func_name]
 ```
+The compatible functions list can be generated from IDB, using [IDA_IFL plugin](https://github.com/hasherezade/ida_ifl).
 
 Example:
 
