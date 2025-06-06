@@ -11,7 +11,7 @@ It must contain the list of functions defined as: the function RVA, and the cust
 
 Example:
 
-Traced module name: `SparkLauncher.dll`. Functions definitions name: `SparkLauncher.dll.func.csv`.
+Traced module name: _`SparkLauncher.dll`_. Functions definitions name: _`SparkLauncher.dll.func.csv`_.
 Content:
 
 ```csv
@@ -26,5 +26,13 @@ Whenever the defined function is called, the call will be listed in the tracelog
 Once the custom functions are defined, we can use their names just as we would use the exported names of modules.
 
 For example, we can further trace their arguments, by adding them to the params list, in [the same way as we would do with the exported APIs](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output).
+
+Example:
+
+Add to the _[`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)_:
+
+```
+SparkLauncher;decrypt_string;1
+```
 
 
