@@ -7,6 +7,7 @@ Welcome to the tiny_tracer wiki!
 + [Tracing an EXE with specific **commandline arguments**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-an-EXE-with-commandline-arguments)
 + [Tracing **DLLs**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-DLLs)
 + [Enable/disable tracing **shellcodes**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
++ [Tracing **selected local functions**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-defined-local-functions)
 + [Tracing **indirect local calls**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls)
 + [Tracing **parameters** of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)
 + [Tracing **syscalls** and their parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
