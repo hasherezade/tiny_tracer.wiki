@@ -32,7 +32,7 @@ Once the custom functions are defined, we can use their names just as we would u
 
 For example, we can further trace their arguments, by adding them to the params list, in [the same way as we would do with the exported APIs](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output).
 
-Example:
+**Example:**
 
 Add to the [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt):
 
