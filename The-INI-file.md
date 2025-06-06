@@ -265,7 +265,7 @@ Log return value of selected functions ([details](https://github.com/hasherezade
 
 ### `FOLLOW_ARGS_RETURN`
 
-Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-arguments-modified-by-the-function).
+Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-arguments-modified-by-the-function)).
 
 ### `PARSE_EXPORTS`
 
