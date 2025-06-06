@@ -33,7 +33,7 @@ libc.so;_IO_puts;1
 
 3. Supply the path to the file into the PIN Tool, as a parameter `-b [your_list]`.
  
-In both runners, for Windows ([`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat)) as well as for Linux ([`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/tiny_runner.sh)), this parameter is already set, leading to the default list. You can update the file name into `WATCH_ARGS` variable, or replace the default file with your own.
+In both runners, for Windows ([`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat)) as well as for Linux ([`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh)), this parameter is already set, leading to the default list. You can update the file name into `WATCH_ARGS` variable, or replace the default file with your own.
 
 Windows example ( [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L29) ):
 ```bat
