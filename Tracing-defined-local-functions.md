@@ -1,6 +1,6 @@
 In case if you want to trace a functions that are statically linked, or otherwise local to the traced module, you can provide an additional file defining those functions.
 
-# The function definitions file
+# The function definitions file (`.func.csv`)
 
 The file must be located in the same directory as the one where the TAG file will be stored. It needs to have be named by the following pattern: `[traced_module_name].func.csv`.
 
