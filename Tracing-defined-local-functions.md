@@ -32,6 +32,19 @@ Custom definitions: 1
 
 Whenever the defined function is called, the call will be listed in the tracelog (the TAG file).
 
+Example:
+
+```
+[...]
+d321;kernel32.GetProcessHeap
+d332;ntdll.RtlAllocateHeap
+3781;kernel32.GetProcessHeap
+378f;kernel32.HeapFree
+ce80;decrypt_string
+158d;kernel32.CreateFileW
+[...]
+```
+
 # Tracing arguments of the local functions
 Once the custom functions are defined, we can use their names just as we would use the exported names of modules.
 
@@ -45,4 +58,21 @@ Add to the [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master
 SparkLauncher;decrypt_string;1
 ```
 
+Sample results in case of [tracing function input and output](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output):
+```
+d321;kernel32.GetProcessHeap
+d332;ntdll.RtlAllocateHeap
+3781;kernel32.GetProcessHeap
+378f;kernel32.HeapFree
+ce80;decrypt_string
+decrypt_string:
+	Arg[0] = ptr 0x00007ff8a01dcc20 -> {\x10\xc4\xcd_\xff\x847\x93}
 
+decrypt_string changed:
+	Arg[0] = ptr 0x00007ff8a01dcc20 -> {\x00CreateF}
+
+decrypt_string returned:
+	ptr 0x00007ff8a01dcc21 -> "CreateFileW"
+
+158d;kernel32.CreateFileW
+```
