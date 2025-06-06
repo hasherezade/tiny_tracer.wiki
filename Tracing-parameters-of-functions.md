@@ -2,7 +2,7 @@ Tiny Tracer allows you to log parameters with which the selected functions (or [
 
 The parameters are logged **only** if the call was made from the module that was set as the object of tracing ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L20)). This helps filtering out the noise.
 
-### Enabling the parameters watch
+# Enabling the parameters watch
 
 In order to enable this option, you need to:
 
@@ -48,7 +48,7 @@ The watched functions are listed at the beginning of tracer's execution:
 
 ![](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/watched_params.png)
 
-### Results
+## Results
 
 The logger can display a parameter in one of the formats:
 - ASCII string (i.e. `Arg[1] = ptr 0x006d9fe8 -> "FlsAlloc"`)
@@ -82,7 +82,24 @@ ecdc;kernel32.GetProcAddress
 	Arg[4] = ptr 0x0058ee3c -> U"C:\Windows\system32\calc.exe"
 ```
 
-### Helpers
+## Helpers
 
 For automatic generation of `params.txt` basing on the executable's Import Table, try: 
 + https://github.com/YoavLevi/IAT-Tracer
+
+
+# Watching arguments modified by the function
+
+You can enable tracking changes in the passed arguments, by setting the relevant option in the INI file.
+
+```
+FOLLOW_ARGS_RETURN=True
+```
+
+# Watching function returns
+
+You can enable tracking values returned by the function, by setting the relevant option in the INI file.
+
+```
+LOG_RETURN_VALUE=True
+```
