@@ -2,14 +2,14 @@ Tiny Tracer allows you to log parameters with which the selected functions (or [
 
 The parameters are logged **only** if the call was made from the module that was set as the object of tracing ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L20)). This helps filtering out the noise.
 
-# Enabling the parameters watch
+# Enabling the arguments watch
 
 In order to enable this option, you need to:
 
 1. Create a list of functions that you want to watch, in the following format:
 
 ```
-[module_name];[func_name];[params_count]
+[module_name];[func_name];[args_count]
 ```
 
 For example:
