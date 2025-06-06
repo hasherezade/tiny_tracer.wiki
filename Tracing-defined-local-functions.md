@@ -16,6 +16,6 @@ Whenever the defined function is called, the call will be listed in the tracelog
 # Tracing arguments of the local functions
 Once the custom functions are defined, we can use their names just as we would use the exported names of modules.
 
-For example, we can further trace their arguments, by adding them to the params list, in [the same way as we would do with the exported APIs](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
+For example, we can further trace their arguments, by adding them to the params list, in [the same way as we would do with the exported APIs](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output).
 
 
