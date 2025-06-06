@@ -277,6 +277,15 @@ Load definitions of the exported functions by parsing the module file on the dis
 
 _WARNING: This feature is currently implemented for Windows only_
 
-Allow to manually set `VolumeSerialNumber` that will be retrieved by functions such as [`GetVolumeInformationA`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationa)/[`GetVolumeInformationW`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationw).
+Allows to manually set `VolumeSerialNumber` that will be retrieved by functions such as [`GetVolumeInformationA`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationa)/[`GetVolumeInformationW`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationw).
+
+Example:
+```ini
+
+VOLUME_ID=0x12345678
+```
+will cause `GetVolumeInformationW` argument `lpVolumeSerialNumber` to be filled with `0x12345678`. 
+
+This feature may be helpful while tracing malware that is tied to a specific volume ID.
 
 If this value is set to 0, the default value is used.
