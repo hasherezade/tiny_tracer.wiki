@@ -31,7 +31,7 @@ if NOT exist %SYSCALLS_TABLE% (
 
 ## Watching syscall parameters
 
-Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions).
+Tracing parameters of selected syscalls can be enabled similarly to [tracing parameters of functions](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output).
 
 In order to enable this option, you need to:
 
