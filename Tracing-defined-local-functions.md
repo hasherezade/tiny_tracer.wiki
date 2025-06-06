@@ -9,6 +9,15 @@ It must contain the list of functions defined as: the function RVA, and the cust
 [RVA],[func_name]
 ```
 
+Example:
+
+Traced module name: `SparkLauncher.dll`. Functions definitions name: `SparkLauncher.dll.func.csv`.
+Content:
+
+```csv
+ce80,decrypt_string
+```
+
 If the file exists in the expected location, it will be loaded automatically at the tracer start.
 
 Whenever the defined function is called, the call will be listed in the tracelog (the TAG file).
