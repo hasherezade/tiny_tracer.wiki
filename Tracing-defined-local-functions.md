@@ -1,0 +1,21 @@
+In case if you want to trace a functions that are statically linked, or otherwise local to the traced module, you can provide an additional file defining those functions.
+
+# The function definitions file
+
+The file must be located in the same directory as the one where the TAG file will be stored. It needs to have be named by the following pattern: `[traced_module_name].func.csv`.
+
+It must contain the list of functions defined as: the function RVA, and the custom name.
+```
+[RVA],[func_name]
+```
+
+If the file exists in the expected location, it will be loaded automatically at the tracer start.
+
+Whenever the defined function is called, the call will be listed in the tracelog (the TAG file).
+
+# Tracing arguments of the functions
+Once the custom functions are defined, we can use their names just as we would use the exported names of modules.
+
+For example, we can further trace their arguments, by adding them to the params list, in the analogous way as we would do with the exported APIs.
+
+
