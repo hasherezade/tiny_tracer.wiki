@@ -261,11 +261,11 @@ Setting the option `EMULATE_SINGLE_STEP` to False may help bypassing some varian
 
 ### `LOG_RETURN_VALUE`
 
-Log return value of selected functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-function-returns)).
+Log return value of selected functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output#watching-function-returns)).
 
 ### `FOLLOW_ARGS_RETURN`
 
-Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-arguments-modified-by-the-function)).
+Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output#watching-arguments-modified-by-the-function)).
 
 ### `PARSE_EXPORTS` (Windows only)
 
