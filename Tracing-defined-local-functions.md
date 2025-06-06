@@ -11,14 +11,18 @@ It must contain the list of functions defined as: the function RVA, and the cust
 
 Example:
 
-Traced module name: _`SparkLauncher.dll`_. Functions definitions name: _`SparkLauncher.dll.func.csv`_.
+Traced module name: `SparkLauncher.dll`. Functions definitions name: `SparkLauncher.dll.func.csv`.
 Content:
 
 ```csv
 ce80,decrypt_string
 ```
 
-If the file exists in the expected location, it will be loaded automatically at the tracer start.
+If the file exists in the expected location, it will be loaded automatically at the tracer start. You can notice how many functions were added by the initialization message printed by TinyTracer, for example:
+
+```
+Custom definitions: 1
+```
 
 Whenever the defined function is called, the call will be listed in the tracelog (the TAG file).
 
@@ -29,7 +33,7 @@ For example, we can further trace their arguments, by adding them to the params 
 
 Example:
 
-Add to the _[`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)_:
+Add to the [`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt):
 
 ```
 SparkLauncher;decrypt_string;1
