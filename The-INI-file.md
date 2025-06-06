@@ -49,6 +49,14 @@ EMULATE_SINGLE_STEP=True
 ;EMULATE_SINGLE_STEP:
 ; On True: when the trap flag was set, throw the SINGLE_STEP exception
 ; On False: the trap flag will be removed and ignored (no exception)
+LOG_RETURN_VALUE=False
+FOLLOW_ARGS_RETURN=False
+PARSE_EXPORTS=False
+;PARSE_EXPORTS:
+; Enable manual exports parsing on module load (from a file). Helpful if in-memory headers were corrupt.
+VOLUME_ID=0
+;VOLUME_ID(hex) (Windows only)
+; If set, the value will be used as VolumeSerialNumber
 ```
 
 You may change the default path to your INI file by editing the variable `SETTINGS_FILE`:
