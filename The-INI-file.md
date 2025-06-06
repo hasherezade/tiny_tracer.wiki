@@ -244,7 +244,7 @@ Supported options:
 
 _This feature is a work in progress._
 
-### `EMULATE_HYPERV`
+### `EMULATE_HYPERV` (Windows only)
 
 _Works if ANTIVM is enabled._ By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to hide VM-related artifacts. However, if `EMULATE_HYPERV` is enabled, it will instead emulate a machine with HyperV enabled (modify the CPUID to impersonate HyperV). This option may be helpful in bypassing VMProtect. It forces the VMProtect-stub to choose a different execution path, that may allow for easier bypass.
 
@@ -258,3 +258,25 @@ _Works if ANTIDEBUG is enabled._ Defines how TinyTracer will behave if the TrapF
 | False | remove and ignore the trap flag (no exception) |
 
 Setting the option `EMULATE_SINGLE_STEP` to False may help bypassing some variants of VMProtect.
+
+### `LOG_RETURN_VALUE`
+
+Log return value of selected functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-function-returns)).
+
+### `FOLLOW_ARGS_RETURN`
+
+Log output values of arguments passed to the defined functions ([details](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions#watching-arguments-modified-by-the-function).
+
+### `PARSE_EXPORTS`
+
+_WARNING: This feature is currently implemented for Windows only_
+
+Load definitions of the exported functions by parsing the module file on the disk. This option may be helpful while tracing malware that obfuscate called APIs by corrupting export tables of modules in memory.
+
+### `VOLUME_ID`
+
+_WARNING: This feature is currently implemented for Windows only_
+
+Allow to manually set `VolumeSerialNumber` that will be retrieved by functions such as [`GetVolumeInformationA`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationa)/[`GetVolumeInformationW`](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getvolumeinformationw).
+
+If this value is set to 0, the default value is used.
