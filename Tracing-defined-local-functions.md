@@ -13,7 +13,7 @@ If the file exists in the expected location, it will be loaded automatically at 
 
 Whenever the defined function is called, the call will be listed in the tracelog (the TAG file).
 
-# Tracing arguments of the functions
+# Tracing arguments of the local functions
 Once the custom functions are defined, we can use their names just as we would use the exported names of modules.
 
 For example, we can further trace their arguments, by adding them to the params list, in the analogous way as we would do with the exported APIs.
