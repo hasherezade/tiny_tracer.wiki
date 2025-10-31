@@ -24,15 +24,13 @@ SLEEP_TIME=10
 STOP_OFFSET_TIME=30
 ;STOP_OFFSET_TIME (dec): 
 ; For how many seconds the execution should pause on a stop offset (defined by stop_offsets.txt)
-DISASM_START=0
-;DISASM_START (hex):
-; An RVA in the traced module from which the disasm should start
-DISASM_STOP=0
-;DISASM_STOP (hex):
-; An RVA in the traced module on which the disasm should end
 DISASM_CTX=False
 ;DISASM_CTX:
 ; When in disasm mode: show the registers changed by every instruction
+DISASM_OUTER=False
+;DISASM_OUTER
+; When in disasm mode: if this flag is set, only instructions within the linear range will be traced
+; (disasm won't follow into the calls and log transitions outside of the scope)
 ANTIDEBUG=0
 ;ANTIDEBUG: (Windows only)
 ; 0 : Disabled
@@ -183,10 +181,9 @@ Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will 
 Wait time in seconds. If the list of stop offsets is defined, this option specifies for how long an execution should pause on a single offset.
 Details described here: [Stop Offsets](https://github.com/hasherezade/tiny_tracer/wiki/Stop-offsets) 
 
-### `DISASM_START`, `DISASM_STOP`, `DISASM_CTX`
+### `DISASM_OUTER`, `DISASM_CTX`
 
-`DISASM_START` and `DISASM_STOP` are virtual offsets (RVA) relative to the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34). If they are defined, TinyTracer will produce the disassembly of all the instructions executed within the range.
-
+Settings for disassembly dumping. 
 Details described here: [Tracing with disasembly](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
 
 ### `LOG_INDIRECT_CALLS`
