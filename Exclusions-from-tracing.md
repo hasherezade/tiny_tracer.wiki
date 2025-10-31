@@ -1,6 +1,6 @@
 # Define the excluded list
 
-In some cases, we want to filter out specific functions from tracing, in order to reduce the noise. We can do it by defining a list of excluded functions. 
+By default, TinyTracer logs all API calls. In some cases, we want to filter out specific functions, or even all functions called from a specific libraries, in order to reduce the noise. We can do it by defining a list of exclusions. 
 
 By default, this list is expected to be in [install32_64/excluded.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt). The default path can be changed in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) (Winows) or [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh) (Linux), by editing analogous lines:
 
@@ -9,7 +9,13 @@ rem List of functions that will be excluded from logging
 set EXCLUDED_FUNC=%PIN_TOOLS_DIR%\excluded.txt
 ```
 
-The exclusions need to be defined in the following format (`;` is the delimiter):
+If we want to exclude a full module, we can simply add its name to the list:
+
+```
+[module_name]
+```
+
+In case of more targeted exclusions, that filter out only specific calls from a specific modules, it can be defined in the following way (`;` is the delimiter):
 ```
 [module_name];[func_name]
 ```
@@ -21,6 +27,8 @@ kernelbase;InitializeCriticalSectionEx
 ```
 
 If the function is excluded, the call to it will not be listed in the `.tag` file. Also, the parameters of the function will not be dumped (even if it was [defined in `params.txt`](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-parameters-of-functions)).
+
+If the full module is excluded, the above will be applied to each and every function that was called from it.
 
 ##  Demo
 
