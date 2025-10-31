@@ -13,5 +13,5 @@ Welcome to the tiny_tracer wiki!
 + [Tracing **syscalls** and their parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
 + [Tracing all executed instructions (**disassembly**), and their context](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
 + [Using the **TAGs** with disassemblers and debuggers](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers)
-+ [Filtering the trace: **excluding** selected functions](https://github.com/hasherezade/tiny_tracer/wiki/Excluding-selected-functions)
++ [Filtering the trace: **excluding** selected functions](https://github.com/hasherezade/tiny_tracer/wiki/Exclusions-from-tracing)
 + [Video tutorials](https://github.com/hasherezade/tiny_tracer/wiki/Video-tutorials) 🎬 
