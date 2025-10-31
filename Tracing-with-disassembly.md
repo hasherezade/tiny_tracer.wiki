@@ -14,7 +14,7 @@ If `DISASM_START` is 0 (undefined), the range will be disabled.
 
 _Example:_
 
-`project1..disasm_range.csv`
+`project1.disasm_range.csv`
 
 ```
 10e4,0
