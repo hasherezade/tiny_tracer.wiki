@@ -9,7 +9,6 @@ Disassembly listing can be enabled per traced module. To do so, you need to crea
 
 Both offsets (`DISASM_START`, `DISASM_STOP`) are RVA, relative to the main traced module, and need to be given as hexadecimal numbers.
 
-If the `DISASM_STOP` is 0 (undefined) the disassembly will continue till the end of the execution. 
 If `DISASM_START` is 0 (undefined), the range will be disabled.
 
 _Example:_
