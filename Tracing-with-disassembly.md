@@ -5,7 +5,7 @@ Using this feature may slow down the tracing, and make the log very noisy - so i
 
 # Disasm ranges
 
-Disassembly listing can be enabled per traced module. To do so, you need to create a file with the same name as the module, with the suffix: `.disasm_range.csv`. You can define multiple ranges, with (optional) labels. Each line of the file defines the start and the stop of particular range. Line format: `DISASM_START,DISASM_STOP,RANGE_LABEL`.
+Disassembly listing can be enabled per traced module. To do so, you need to create a file with **the same name as the module (along with the module's extension)**, with the suffix: `.disasm_range.csv`. You can define multiple ranges, with (optional) labels. Each line of the file defines the start and the stop of particular range. Line format: `DISASM_START,DISASM_STOP,RANGE_LABEL`.
 
 Both offsets (`DISASM_START`, `DISASM_STOP`) are RVA, relative to the main traced module, and need to be given as hexadecimal numbers.
 
