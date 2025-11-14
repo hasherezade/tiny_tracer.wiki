@@ -48,7 +48,7 @@ The field `DISASM_DEPTH` in  [TinyTracer.ini](https://github.com/hasherezade/tin
 
 | Value  | Meaning  |
 | ------ |:---------|
-| 0 | disabled (the file *.disasm_range.csv will be ignored) |
+| 0 | disabled (the file `*.disasm_range.csv` will be ignored) |
 | 1 | the tracing will be contained within the range boundaries (linear)|
 | 2 | the disasm log will start when the `DISASM_START` is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit.|
 | 3 | follow the new threads created by the traced range |
