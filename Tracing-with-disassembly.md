@@ -9,7 +9,9 @@ Disassembly listing can be enabled per traced module. To do so, you need to crea
 
 Both offsets (`DISASM_START`, `DISASM_STOP`) are RVA, relative to the main traced module, and need to be given as hexadecimal numbers.
 
-If `DISASM_START` is 0 (undefined), the range will be disabled.
+If `DISASM_START` is 0 (undefined), the range will be disabled. 
+
+If `DISASM_STOP` is 0 (undefined) the behavior depends on the defined disasm depth. In case of linear tracing - it will result in printing a single disasembly line, registered at `DISASM_START`. If deeper, non-liner tracing is enabled, the disasm will follow since `DISASM_START` till the process termination.
 
 The output (disasm line) is defined as:
 
