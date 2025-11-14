@@ -42,13 +42,16 @@ The disasm line is defined as:
 [RVA];[[ThreadID]] [disasm line]
 ```
 
-# Disasm mode (outer or followed)
+# Disasm depth
 
-The field `DISASM_OUTER` in  [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop) specifies if the disasembly tracing will be within the defined range only. 
+The field `DISASM_DEPTH` in  [TinyTracer.ini](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#disasm_start-disasm_stop) specifies if the disasembly tracing will be within the defined range only. 
 
-If set to `True` the tracing will be contained within the range boundaries (linear).
-
-If set to `False`, the disasm log will start when the `DISASM_START` is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit.
+| Value  | Meaning  |
+| ------ |:---------|
+| 0 | disabled (the file *.disasm_range.csv will be ignored) |
+| 1 | the tracing will be contained within the range boundaries (linear)|
+| 2 | the disasm log will start when the `DISASM_START` is hit, and follow into all the watched regions (including shellcodes), till the `DISASM_STOP` is hit.|
+| 3 | follow the new threads created by the traced range |
 
 # Dumping the context
 
