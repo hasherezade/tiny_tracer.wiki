@@ -11,6 +11,12 @@ Both offsets (`DISASM_START`, `DISASM_STOP`) are RVA, relative to the main trace
 
 If `DISASM_START` is 0 (undefined), the range will be disabled.
 
+The output (disasm line) is defined as:
+
+```
+[RVA];[[ThreadID]] [disasm line]
+```
+
 _Example:_
 
 `project1.disasm_range.csv`
@@ -35,11 +41,6 @@ Tracelog (fragment):
 
 ```
 
-The disasm line is defined as:
-
-```
-[RVA];[[ThreadID]] [disasm line]
-```
 
 # Disasm depth
 
