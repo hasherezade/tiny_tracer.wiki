@@ -183,7 +183,7 @@ Sleep time in milliseconds (active if `HOOK_SLEEP` is enabled). This value will 
 Wait time in seconds. If the list of stop offsets is defined, this option specifies for how long an execution should pause on a single offset.
 Details described here: [Stop Offsets](https://github.com/hasherezade/tiny_tracer/wiki/Stop-offsets) 
 
-### `DISASM_OUTER`, `DISASM_CTX`
+### `DISASM_DEPTH`, `DISASM_CTX`
 
 Settings for disassembly dumping. 
 Details described here: [Tracing with disasembly](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
