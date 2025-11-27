@@ -8,7 +8,7 @@ Welcome to the tiny_tracer wiki!
 + [Tracing **DLLs**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-DLLs)
 + [Enable/disable tracing **shellcodes**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-shellcodes)
 + [Tracing **selected local functions**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-defined-local-functions)
-+ [Tracing **indirect local calls**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls)
++ [Tracing **indirect local calls and jumps**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-branching)
 + [Tracing functions input and output (**parameters**, returns)](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output)
 + [Tracing **syscalls** and their parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
 + [Tracing all executed instructions (**disassembly**), and their context](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
