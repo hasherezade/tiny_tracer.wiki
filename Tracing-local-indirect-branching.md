@@ -22,7 +22,7 @@ When this type of tracing is enabled, the RVA from where the indirect call/jump 
 
 Format:
 ```
-<RVA>;to: <VA of the called function> [<Module Load Base> + <RVA of the called function>]
+<RVA>;[<instruction>] to: <VA of the called function> [<Module Load Base> + <RVA of the called function>]
 ```
 
 Example:
