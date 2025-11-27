@@ -27,10 +27,10 @@ Format:
 
 Example:
 ```
-24875;to: c970c7 [c70000 + 270c7]
-2487d;to: c79fb0 [c70000 + 9fb0]
-24896;to: c970c7 [c70000 + 270c7]
-2489e;to: c79fb0 [c70000 + 9fb0]
+24875;[call esi] to: c970c7 [c70000 + 270c7]
+2487d;[call esi] to: c79fb0 [c70000 + 9fb0]
+24896;[call esi] to: c970c7 [c70000 + 270c7]
+2489e;[call esi] to: c79fb0 [c70000 + 9fb0]
 ```
 
 After [loading the TAG file into a disassembler](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers), the view gets enriched with the target addresses:
