@@ -190,7 +190,7 @@ Details described here: [Tracing with disasembly](https://github.com/hasherezade
 
 ### `LOG_INDIRECT_CALLS`
 
-Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-calls).
+Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-branching).
 
 ### `ANTIDEBUG`
 
