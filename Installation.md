@@ -60,6 +60,12 @@ If you compile them on your own, without using the script, you must copy the bin
 
 **Using Visual Studio as IDE (optional):** Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included [`CppProperties.json`](https://github.com/hasherezade/tiny_tracer/blob/master/CppProperties.json) and [`tasks.vs.json`](https://github.com/hasherezade/tiny_tracer/blob/master/tasks.vs.json) provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
 
+![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build.png)
+
+If the build was successful you will see the information about it in the "Output":
+
+![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build_ok.png)
+
 ## How to install
 
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
