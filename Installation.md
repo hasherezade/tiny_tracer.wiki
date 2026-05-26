@@ -6,44 +6,58 @@ Intel PIN is available for free [here](https://software.intel.com/en-us/articles
 
 # On Windows
 
+
 To compile Tiny Tracer, you need:
-+ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.31, MSVC)
-  + If you need to use Pin >= 3.26 to Pin <= 3.31, use [`TinyTracer.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer.vcxproj) - default
-  + If you need to use Pin < 3.26, use [`TinyTracer_Pin3.25.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.25.vcxproj) - works for Pin: 3.19 - 3.25
-  + If you need to use Pin < 3.19, use [`TinyTracer_Pin3.18.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/master/TinyTracer_Pin3.18.vcxproj) - works for Pin: 3.16 - 3.18
-+ [Visual Studio](https://visualstudio.microsoft.com/downloads/) : minimum 2012
++  [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads): a version relevant to the particular release (the last tested was 4.2, LLVM clang-cl)
++  [MSYS2](https://www.msys2.org/)
++  `clang-cl`
++  Optional: Visual Studio (minimum 2022)
 
-*NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
+You can get `clang-cl` in one of two ways:
+- **With Visual Studio 2022**: Install the **C++ Clang tools for Windows** component via the Visual Studio Installer. The compiler will be at:
+  `C:\Program Files\Microsoft Visual Studio\2022\<edition>\VC\Tools\Llvm\x64\bin\clang-cl.exe`
+- **Without Visual Studio**: Download and install the standalone LLVM package from [LLVM GitHub releases](https://github.com/llvm/llvm-project/releases) (look for `LLVM-<version>-win64.exe`). The compiler will be at:
+  `C:\Program Files\LLVM\bin\clang-cl.exe`
 
-*If you have any problems with building the project, you can use the test builds from the [AppVeyor server](https://ci.appveyor.com/project/hasherezade/tiny-tracer). Select the platform, and then 'Artifacts'. Check the 'Console' output to see what version of Pin is required to use them.*
+> [!IMPORTANT]  
+> If you need to use Pin < 4.0, use the older versions of TinyTracer that can be found in the releases, and follow the [Legacy Build instructions](https://github.com/hasherezade/tiny_tracer/wiki/Legacy-build).
 
 ## How to compile
 
-Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`:
+**Steps:**
 
-![install dir](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/install_dir.png)
+1. Install the `mingw-w64-x86_64-make` package in MSYS2:
+   ```
+   pacman -S mingw-w64-x86_64-make
+   ```
 
-You can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
+2. Clone this repo into `\source\tools` inside your Pin root directory.
 
-Once you have your PIN unpacked, you need to clone/copy the sources of tiny tracer into `\source\tools`. For the default configuration to work, the root directory of TinyTracer should be: `tiny_tracer`.
+3. Open the **MSYS2 MINGW64** shell and navigate to the project:
+   ```
+   cd /c/pin/source/tools/tiny_tracer
+   ```
 
-![tiny_tracer_copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tiny_tracer_copied.png)
+4. Make sure `clang-cl` is on your PATH:
+   ```
+   # If installed via Visual Studio:
+   export PATH="/c/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin:$PATH"
 
-Now open the `TinyTracer.vcxproj` in Visual Studio.  For the purpose of backward compatibility, the project is targeted to Visual Studio 2012, but you can easily retarget it to any newer version. To do so, right click on the solution head, and choose `Retarget solution` from the menu.
+   # If installed standalone:
+   export PATH="/c/Program Files/LLVM/bin:$PATH"
+   ```
 
-![Retarget solution](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/retarget_solution.png)
-
-Compile 2 versions of the `TinyTracer.dll`: 32 and 64 bit in a `Release` mode.
-
-![Release mode](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/release_build.png)
-
-After compiling the sources, you can use a batch script: [`move_dlls.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/move_dlls.bat):
-
-![move_dlls.bat](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/move_dlls.png)
-
-The script will move both versions of the compiled DLL into the installation directory under the desired names: `TinyTracer32.dll` and `TinyTracer64.dll`.
+5. Build:
+   ```
+   bash make_mingw.sh
+   ```
+The script automatically builds both version of the tool: 32 and 64-bit, and copies them into the installation directory: [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) under the desired names: `TinyTracer32.dll` and `TinyTracer64.dll`.
 
 ![TinyTracer DLLs copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/dlls_copied.png)
+
+If you compile them on your own, without using the script, you must copy the binaries manually.
+
+**Using Visual Studio as IDE (optional):** Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included `CppProperties.json` and `.vs/tasks.vs.json` provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
 
 ## How to install
 
