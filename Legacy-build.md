@@ -36,3 +36,6 @@ After compiling the sources, you can use a batch script: [`move_dlls.bat`](https
 The script will move both versions of the compiled DLL into the installation directory under the desired names: `TinyTracer32.dll` and `TinyTracer64.dll`.
 
 ![TinyTracer DLLs copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/dlls_copied.png)
+
+After that, follow the [installation instructions](https://github.com/hasherezade/tiny_tracer/wiki/Installation#how-to-install).
+
