@@ -20,7 +20,7 @@ You can get `clang-cl` in one of two ways:
   `C:\Program Files\LLVM\bin\clang-cl.exe`
 
 > [!IMPORTANT]  
-> If you need to use Pin < 4.0, use the older versions of TinyTracer that can be found in the releases, and follow the [Legacy Build instructions](https://github.com/hasherezade/tiny_tracer/wiki/Legacy-build).
+> If you need to use Pin < 4.0, use the older versions of TinyTracer < 4.0 that can be found in the [releases](https://github.com/hasherezade/tiny_tracer/releases), and follow the [Legacy Build instructions](https://github.com/hasherezade/tiny_tracer/wiki/Legacy-build).
 
 ## How to compile
 
