@@ -14,13 +14,13 @@ To compile Tiny Tracer, you need:
 +  Optional: Visual Studio (minimum 2022)
 
 You can get `clang-cl` in one of two ways:
-- **With Visual Studio 2022**: Install the **C++ Clang tools for Windows** component via the Visual Studio Installer. The compiler will be at:
-  `C:\Program Files\Microsoft Visual Studio\2022\<edition>\VC\Tools\Llvm\x64\bin\clang-cl.exe`
+- **With Visual Studio**: Install the **C++ Clang tools for Windows** component via the Visual Studio Installer. The compiler will be at:
+  `C:\Program Files\Microsoft Visual Studio\20xx\<edition>\VC\Tools\Llvm\x64\bin\clang-cl.exe`
 - **Without Visual Studio**: Download and install the standalone LLVM package from [LLVM GitHub releases](https://github.com/llvm/llvm-project/releases) (look for `LLVM-<version>-win64.exe`). The compiler will be at:
   `C:\Program Files\LLVM\bin\clang-cl.exe`
 
 > [!IMPORTANT]  
-> If you need to use Pin < 4.0, use the older versions of TinyTracer < 4.0 that can be found in the [releases](https://github.com/hasherezade/tiny_tracer/releases), and follow the [Legacy Build instructions](https://github.com/hasherezade/tiny_tracer/wiki/Legacy-build).
+> If you need to build with PIN < 4.0, use the older versions of TinyTracer (< 4.0) that can be found in the [releases](https://github.com/hasherezade/tiny_tracer/releases), and follow the [Legacy Build instructions](https://github.com/hasherezade/tiny_tracer/wiki/Legacy-build).
 
 ## How to compile
 
@@ -57,7 +57,7 @@ The script automatically builds both version of the tool: 32 and 64-bit, and cop
 
 If you compile them on your own, without using the script, you must copy the binaries manually.
 
-**Using Visual Studio as IDE (optional):** Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included `CppProperties.json` and `.vs/tasks.vs.json` provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
+**Using Visual Studio as IDE (optional):** Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included [`CppProperties.json`](https://github.com/hasherezade/tiny_tracer/blob/master/CppProperties.json) and [`tasks.vs.json`](https://github.com/hasherezade/tiny_tracer/blob/master/tasks.vs.json) provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
 
 ## How to install
 
