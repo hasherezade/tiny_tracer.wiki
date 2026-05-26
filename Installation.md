@@ -1,5 +1,3 @@
-# Prerequisites
-
 Tiny Tracer is a PIN tool, it means in order to run it you need Intel PIN platform.
 
 Intel PIN is available for free [here](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads). PIN's license does not allow for distribution of the tools in a compiled form, that's why you need to compile them from the sources.
