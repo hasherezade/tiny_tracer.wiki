@@ -10,7 +10,7 @@ To compile Tiny Tracer, you need:
 +  [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads): a version relevant to the particular release (the last tested was 4.2, LLVM clang-cl)
 +  [MSYS2](https://www.msys2.org/)
 +  `clang-cl`
-+  Optional: Visual Studio (minimum 2022)
++  Optional: Visual Studio (minimum 2019)
 
 You can get `clang-cl` in one of two ways:
 - **With Visual Studio**: Install the **C++ Clang tools for Windows** component via the Visual Studio Installer. The compiler will be at:
@@ -29,6 +29,8 @@ You can get `clang-cl` in one of two ways:
    ```
    pacman -S mingw-w64-x86_64-make
    ```
+
+![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/install_mingw.png)
 
 2. Clone this repo into `\source\tools` inside your Pin root directory.
 
