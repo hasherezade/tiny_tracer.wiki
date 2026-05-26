@@ -23,7 +23,7 @@ You can get `clang-cl` in one of two ways:
 
 ## How to compile
 
-**Steps:**
+**Prerequisites:**
 
 1. Install the `mingw-w64-x86_64-make` package in MSYS2:
    ```
@@ -32,14 +32,24 @@ You can get `clang-cl` in one of two ways:
 
 ![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/install_mingw.png)
 
-2. Clone this repo into `\source\tools` inside your Pin root directory.
+2. Download the required version of the PIN platform and unpack it to your destination directory. The recommended path is `C:\pin`:
 
-3. Open the **MSYS2 MINGW64** shell and navigate to the project:
+![install dir](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/install_dir.png)
+
+You can use any path of your choice, just remember that it will cause you to have some additional work editing some paths during installation.
+
+3. Clone the tool repo into `\source\tools` inside your Pin root directory. For the default configuration to work, the root directory of TinyTracer should be: `tiny_tracer`.
+
+![tiny_tracer_copied](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/tiny_tracer_copied.png)
+
+**Command line build:**
+
+1. Open the **MSYS2 MINGW64** shell and navigate to the project:
    ```
    cd /c/pin/source/tools/tiny_tracer
    ```
 
-4. Make sure `clang-cl` is on your PATH:
+2. Make sure `clang-cl` is on your PATH:
    ```
    # If installed via Visual Studio:
    export PATH="/c/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin:$PATH"
@@ -48,7 +58,7 @@ You can get `clang-cl` in one of two ways:
    export PATH="/c/Program Files/LLVM/bin:$PATH"
    ```
 
-5. Build:
+3. Build:
    ```
    bash make_mingw.sh
    ```
@@ -58,7 +68,9 @@ The script automatically builds both version of the tool: 32 and 64-bit, and cop
 
 If you compile them on your own, without using the script, you must copy the binaries manually.
 
-**Using Visual Studio as IDE (optional):** Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included [`CppProperties.json`](https://github.com/hasherezade/tiny_tracer/blob/master/CppProperties.json) and [`tasks.vs.json`](https://github.com/hasherezade/tiny_tracer/blob/master/tasks.vs.json) provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
+**Using Visual Studio as IDE (optional):** 
+
+Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included [`CppProperties.json`](https://github.com/hasherezade/tiny_tracer/blob/master/CppProperties.json) and [`tasks.vs.json`](https://github.com/hasherezade/tiny_tracer/blob/master/tasks.vs.json) provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
 
 ![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build.png)
 
