@@ -185,4 +185,7 @@ Hello World!
 
 As the execution progress, the log will be saved in a file with a `.tag` extension.
 
-You can enable/disable features by editing [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file) located in the `install32_64` directory.
+# How to configure
+
+You can enable/disable features by editing [`TinyTracer.ini`](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file) located in the `install32_64` directory. Please follow the configuration details described in this Wiki.
+
