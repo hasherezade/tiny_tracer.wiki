@@ -9,8 +9,6 @@ To compile Tiny Tracer, you need:
 
 *NOTE: Since the version 3.20 Pin has dropped a support for old versions of Windows. If you need to use the tool on Windows lower than 8, try to compile it with Pin 3.19 (or below).*
 
-*If you have any problems with building the project, you can use the test builds from the [AppVeyor server](https://ci.appveyor.com/project/hasherezade/tiny-tracer). Select the platform, and then 'Artifacts'. Check the 'Console' output to see what version of Pin is required to use them.*
-
 ## How to compile
 
 Once you downloaded the PIN platform, you need to unpack it to your destination directory. The recommended path is `C:\pin`:
