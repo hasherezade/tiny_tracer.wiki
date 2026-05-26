@@ -1,3 +1,5 @@
+Instructions for TinyTracer < 4.0
+
 # On Windows
 
 To compile Tiny Tracer, you need:
