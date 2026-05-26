@@ -83,7 +83,7 @@ As the execution progress, the log will be saved in a file with a `.tag` extensi
 
 For viewing the log in real-time I recommend [Baretail](https://www.baremetalsoft.com/baretail/).
 
-Follow the [configuration instructions](https://github.com/hasherezade/tiny_tracer/wiki/Installation/_edit#how-to-configure) in order to enable/disable needed features.
+Follow the [configuration instructions](https://github.com/hasherezade/tiny_tracer/wiki/Installation#how-to-configure) in order to enable/disable needed features.
 
 ## Attaching to an existing process
 
