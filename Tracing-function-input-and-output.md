@@ -5,10 +5,26 @@ The parameters are logged **only** if the call was made from the module that was
 # Global and local arguments watch
 
 TinyTracer allows to provide two types of watchlists: 
-+  global ([`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt), defined in [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) )
++  global ([`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt), defined in [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) )¹
 +  local: (`[module].[ext].params.txt`) relative to the traced module, provided in the same directory where the TAG file will be generated
 
 Both lists follow identical format.
+
+¹ It is possible to change the default path, which is explained in the next paragraph.
+
+# Changing the path to the global list
+
+The default global list is defined as `params.txt` and fetched from `install32_64`. However, if for whatever reason you want to fetch it from different location, you can do it by modifying the Tiny Tracer execution commandline, and changing the parameter `-b`. Format: `-b [your_list]`.
+
+In both runners, for Windows ([`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat)) as well as for Linux ([`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh)), this parameter is already set, and populated from `WATCH_ARGS` variable. You can change the path by modifying the `WATCH_ARGS` value, or replace the default file with your own (recommended).
+
+Windows example ( [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L29) ):
+
+```bat
+rem WATCH_ARGS - a file with a list of functions which's parameters will be logged
+rem The file must be a list of records in a format: [dll_name];[func_name];[parameters_count]
+set WATCH_ARGS=%PIN_TOOLS_DIR%\params.txt
+```
 
 # Enabling the arguments watch
 
@@ -22,7 +38,7 @@ In order to enable this option, you need to:
 
 For example:
 
-_Windows¹:_
+_Windows²:_
 
 ```
 Kernel32;LoadLibraryW;1
@@ -35,20 +51,9 @@ _Linux:_
 libc.so;_IO_puts;1
 ```
 
-*¹ TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
+*² TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
 
-2. Save this list into a file.
-
-3. Supply the path to the file into the PIN Tool, as a parameter `-b [your_list]`.
- 
-In both runners, for Windows ([`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat)) as well as for Linux ([`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh)), this parameter is already set, leading to the default list. You can update the file name into `WATCH_ARGS` variable, or replace the default file with your own.
-
-Windows example ( [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L29) ):
-```bat
-rem WATCH_ARGS - a file with a list of functions which's parameters will be logged
-rem The file must be a list of records in a format: [dll_name];[func_name];[parameters_count]
-set WATCH_ARGS=%PIN_TOOLS_DIR%\params.txt
-```
+Save this list into a file.
 
 *Currently TinyTracer allows you to watch up to 10 parameters per function*.
 
