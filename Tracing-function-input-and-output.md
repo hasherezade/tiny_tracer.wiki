@@ -1,9 +1,9 @@
 Tiny Tracer allows you to log input and output of functions (or [syscalls](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)).
 
 You can get visibility into:
-+  arguments with which the functions were called
-+  arguments that were modified after the function call
-+  the return value of the function
++  [arguments with which the functions were called](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output#enabling-the-arguments-watch)
++  [arguments that were modified after the function call](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output#watching-arguments-modified-by-the-function)
++  [the return value of the function](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output#watching-function-returns)
 
 The parameters are logged **only** if the call was made from the module that was set as the object of tracing ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L20)). This helps filtering out the noise.
 
