@@ -70,13 +70,27 @@ If you compile them on your own, without using the script, you must copy the bin
 
 Open the `tiny_tracer` folder via **File -> Open -> Folder**. The included [`CppProperties.json`](https://github.com/hasherezade/tiny_tracer/blob/master/CppProperties.json) and [`tasks.vs.json`](https://github.com/hasherezade/tiny_tracer/blob/master/tasks.vs.json) provide IntelliSense and build integration. The build still goes through the makefile - Visual Studio is used only as an editor.
 
-![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build.png)
+First, select the version that you want to build:
+
+![vs_select_config](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_select_config.png)
+
+Run the build from the context menu at the root of the project:
+
+![vs_build](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build.png)
 
 If the build was successful you will see the information about it in the "Output":
 
-![install_mingw](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build_ok.png)
+![vs_build_ok](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build_ok.png)
 
-## How to install
+Once you built both 32 and 64-bit version, run the installation script to copy the DLLs into the `install32_64` directory:
+
+![vs_install](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_install.png)
+
+If the installation was successful, you will see the information about it in the output:
+
+![vs_tt_installed](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_tt_installed.png)
+
+## Adding to the context menu
 
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
 If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
