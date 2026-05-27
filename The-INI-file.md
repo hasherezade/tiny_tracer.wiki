@@ -174,9 +174,7 @@ Arg[0] = ptr 0x76fb0000 -> {MZ\x90\x00\x03\x00\x00\x00}
 ```
 Printable characters are dumped as literals, while non-printable, in form: `\x{hex:ASCII value}`.
 
-### `HOOK_SLEEP`
-
-_WARNING: This feature is currently implemented for Windows only_
+### `HOOK_SLEEP` (Windows only)
 
 Enable `NtDelayExecution` hook, which allows you to change the slept time. In order to enable, set:
 
@@ -202,9 +200,7 @@ Details described here: [Tracing with disasembly](https://github.com/hasherezade
 
 Allows to log indirect calls (and jumps) to local functions. More information [here](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-branching).
 
-### `ANTIDEBUG`
-
-_WARNING: This feature is currently implemented for Windows only_
+### `ANTIDEBUG` (Windows only)
 
 Log occurrences of selected AntiDebug techniques. The occurrences are tagged with `[ANTIDEBUG]` label. May contain links to materials describing a corresponding technique. Example:
 
@@ -231,10 +227,7 @@ Supported options:
 
 When the Deep mode is enabled, tracer will also accelerate time retrieved by `GetTickCount`/`GetTickCount64`.
 
-### `ANTIVM`
-
-
-_WARNING: This feature is currently implemented for Windows only_
+### `ANTIVM` (Windows only)
 
 Log occurrences of selected AntiVM techniques. The occurrences are tagged with `[ANTIVM]` label. May contain links to materials describing a corresponding technique. Example:
 
