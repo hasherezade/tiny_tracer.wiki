@@ -30,9 +30,7 @@ However, it is recommended to replace the default file with your own rather than
 
 # Enabling the arguments watch
 
-In order to enable this option, you need to:
-
-1. Create a list of functions that you want to watch, in the following format:
+In order to use this feature, you need to create a list of functions that you want to watch. The list must follow the following format:
 
 ```
 [module_name];[func_name];[args_count]
@@ -54,8 +52,6 @@ libc.so;_IO_puts;1
 ```
 
 *² TinyTracer comes with a default list for Windows: [install32_64/params.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt)*
-
-Save this list into a file.
 
 *Currently TinyTracer allows you to watch up to 10 parameters per function*.
 
