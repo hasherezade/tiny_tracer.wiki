@@ -19,13 +19,17 @@ rem List of functions that will be excluded from logging
 set EXCLUDED_FUNC=%PIN_TOOLS_DIR%\excluded.txt
 ```
 
-# Exclusion format
+#  Exclusion format
+
+##  Excluding a module
 
 If we want to exclude a full module, we can simply add its name to the list:
 
 ```
 [module_name]
 ```
+
+##  Excluding a function
 
 In case of more targeted exclusions, that filter out only specific calls from a specific modules, it can be defined in the following way (`;` is the delimiter):
 ```
