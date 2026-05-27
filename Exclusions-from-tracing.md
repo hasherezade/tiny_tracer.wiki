@@ -1,4 +1,12 @@
-By default, TinyTracer logs all API calls. In some cases, we want to filter out specific functions, or even all functions called from a specific libraries, in order to reduce the noise. We can do it by defining a list of exclusions. 
+By default, TinyTracer logs all API calls. In some cases, we want to filter out the log to reduce the noise. We can do it by defining a list of exclusions.
+
+Two levels of exclusion are available:
++  per **module**
++  per **function**
+
+If the function is excluded, the call to it will not be listed in the `.tag` file. Also, the parameters of the function will not be dumped (even if it was [defined in `params.txt`](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output/)).
+
+If the full module is excluded, the above will be applied to each and every function that was called from it.
 
 #  Global and local exclusion lists
 
@@ -42,9 +50,6 @@ Example:
 kernelbase;InitializeCriticalSectionEx
 ```
 
-If the function is excluded, the call to it will not be listed in the `.tag` file. Also, the parameters of the function will not be dumped (even if it was [defined in `params.txt`](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output/)).
-
-If the full module is excluded, the above will be applied to each and every function that was called from it.
 
 ##  Demo
 
