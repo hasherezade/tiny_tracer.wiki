@@ -86,7 +86,7 @@ Once you built both 32 and 64-bit version, run the installation script to copy t
 
 ![vs_install](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_install.png)
 
-If the installation was successful, you will see the information about it in the output:
+If the installation was successful, you will see the information about it in the "Output":
 
 ![vs_tt_installed](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_tt_installed.png)
 
