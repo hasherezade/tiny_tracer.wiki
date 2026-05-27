@@ -2,12 +2,26 @@
 
 By default, TinyTracer logs all API calls. In some cases, we want to filter out specific functions, or even all functions called from a specific libraries, in order to reduce the noise. We can do it by defining a list of exclusions. 
 
+#  Global and local exclusion lists
+
+TinyTracer allows to provide two types of exclusion lists: 
++  global ([`excluded.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt), defined in [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) )¹
++  local: (`[module].[ext].excluded.txt`) relative to the traced module, provided in the same directory where the TAG file will be generated
+
+Both lists follow identical format.
+
+¹ It is possible to change the default path, which is explained in the next paragraph.
+
+##  Changing the path to the global list
+
 By default, this list is expected to be in [install32_64/excluded.txt](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/excluded.txt). The default path can be changed in [`run_me.bat`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat) (Winows) or [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh) (Linux), by editing analogous lines:
 
 ```bat
 rem List of functions that will be excluded from logging
 set EXCLUDED_FUNC=%PIN_TOOLS_DIR%\excluded.txt
 ```
+
+# Exclusion format
 
 If we want to exclude a full module, we can simply add its name to the list:
 
