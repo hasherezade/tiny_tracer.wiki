@@ -10,7 +10,7 @@ Welcome to the tiny_tracer wiki!
 + [Tracing **selected local functions**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-defined-local-functions)
 + [Tracing **indirect local calls and jumps**](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-local-indirect-branching)
 + [Tracing functions **input and output** (arguments, returns)](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-function-input-and-output)
-+ [Tracing **syscalls** and their parameters](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
++ [Tracing **syscalls** and their arguments](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-syscalls)
 + [Tracing all executed instructions (**disassembly**), and their context](https://github.com/hasherezade/tiny_tracer/wiki/Tracing-with-disassembly)
 + [Using the **TAGs** with disassemblers and debuggers](https://github.com/hasherezade/tiny_tracer/wiki/Using-the-TAGs-with-disassemblers-and-debuggers)
 + [Filtering the trace: **excluding** selected functions or modules](https://github.com/hasherezade/tiny_tracer/wiki/Exclusions-from-tracing)
