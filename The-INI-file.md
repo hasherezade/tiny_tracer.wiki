@@ -252,7 +252,7 @@ _This feature is a work in progress._
 
 _Works if [ANTIVM](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#antivm-windows-only) is enabled._ 
 
-By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to hide VM-related artifacts. However, if `EMULATE_HYPERV` is enabled, it will instead emulate a machine with HyperV enabled (modify the CPUID to impersonate HyperV). This option may be helpful in bypassing VMProtect. It forces the VMProtect-stub to choose a different execution path, that may allow for easier bypass.
+By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to hide VM-related artifacts. However, if this option is set, it will instead modify the CPUID to impersonate a machine with HyperV enabled. This may be helpful in bypassing VMProtect. It forces the VMProtect-stub to choose a different execution path, that may allow for easier bypass.
 
 ### `EMULATE_SINGLE_STEP`
 
