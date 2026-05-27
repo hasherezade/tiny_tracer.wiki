@@ -1,5 +1,3 @@
-# Define the excluded list
-
 By default, TinyTracer logs all API calls. In some cases, we want to filter out specific functions, or even all functions called from a specific libraries, in order to reduce the noise. We can do it by defining a list of exclusions. 
 
 #  Global and local exclusion lists
