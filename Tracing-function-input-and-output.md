@@ -2,7 +2,7 @@ Tiny Tracer allows you to log parameters with which the selected functions (or [
 
 The parameters are logged **only** if the call was made from the module that was set as the object of tracing ([`TRACED_MODULE`](https://github.com/hasherezade/tiny_tracer/blob/e1aa0eb85fe29b744aa1a718f2fb5f8c4ec34783/install32_64/run_me.bat#L20)). This helps filtering out the noise.
 
-# Global and local arguments watch
+#  Global and local arguments watch
 
 TinyTracer allows to provide two types of watchlists: 
 +  global ([`params.txt`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/params.txt), defined in [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) )¹
@@ -12,7 +12,7 @@ Both lists follow identical format.
 
 ¹ It is possible to change the default path, which is explained in the next paragraph.
 
-# Changing the path to the global list
+##  Changing the path to the global list
 
 The default global list is defined as `params.txt` and fetched from `install32_64`. However, if for whatever reason you want to fetch it from different location, you can do it by modifying the Tiny Tracer execution commandline, and changing the parameter `-b`. Format: `-b [your_list]`.
 
