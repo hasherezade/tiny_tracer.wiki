@@ -90,7 +90,7 @@ If the installation was successful, you will see the information about it in the
 
 ![vs_tt_installed](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_tt_installed.png)
 
-## Adding to the context menu
+## Adding accessibility
 
 The TinyTracer can be added to the context menu, so that you can trace conveniently any executable of your choice. 
 If your PIN platform is in `C:\pin`, you don't have to make any changes in the scripts.
@@ -174,7 +174,7 @@ If everything went fine, the script will finish its execution with printing:
 [+] 32 bit install ok.
 ```
 
-## How to install
+## Adding accessibility
 
 Assuming that you built TinyTracer with `make_linux.sh` and you have both components in place, now you can trace applications using [`tiny_runner.sh`](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/tiny_runner.sh). If you didn't change the recommended path, this script does not require any modifications. Otherwise you need to edit the paths within a script accordingly.
 
