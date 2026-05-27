@@ -6,7 +6,7 @@ The list of stop offsets is defined per traced module by a dedicated file.
 
 # The stop offsets definitions file (`.stop_offsets.txt`)
 
-The definition file must be located in the same directory as the one where the TAG file will be stored. It needs be named by the following pattern: `[traced_module_name].stop_offsets.txt` (i.e. `crackme.exe.stop_offsets.txt`)
+The definition file must be located in the same directory as the one where the TAG file will be stored (by default, it is the directory where the run executable resides). It needs be named by the following pattern: `[traced_module_name].stop_offsets.txt` (i.e. `crackme.exe.stop_offsets.txt`)
 
 Stop offsets are defined as relative offsets within the [traced module](https://github.com/hasherezade/tiny_tracer/blob/master/install32_64/run_me.bat#L34) (RVA). We may also specify how many times execution should stop at particular offset (by default it is 0 - meaning infinite number of times).
 
