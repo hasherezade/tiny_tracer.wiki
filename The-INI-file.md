@@ -4,6 +4,10 @@ Some settings can be configured with the help of INI file. The default version o
 
 ```ini
 ENABLE_SHORT_LOGGING=True
+FLUSH_INTERVAL=1
+;FLUSH_INTERVAL
+; Automatic log flush interval in seconds.
+; -1 disables auto flush, 0 flushes every write.
 USE_DEBUG_SYMBOLS=False
 FOLLOW_SHELLCODES=1
 ;FOLLOW_SHELLCODES:
