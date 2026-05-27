@@ -2,7 +2,7 @@ In case if you want to trace a functions that are statically linked, or otherwis
 
 # The function definitions file (`.func.csv`)
 
-The file must be located in the same directory as the one where the TAG file will be stored. It needs to be named by the following pattern: `[traced_module_name].func.csv` (i.e. `crackme.exe.func.csv`).
+The file must be located in the same directory as the one where the TAG file will be stored (by default, it is the directory where the run executable resides). It needs to be named by the following pattern: `[traced_module_name].func.csv` (i.e. `crackme.exe.func.csv`).
 
 It must contain the list of functions defined as: the function RVA, and the custom name.
 ```
