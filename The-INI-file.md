@@ -99,7 +99,9 @@ Otherwise only the DLL name is logged:
 
 ### `FLUSH_INTERVAL`
 
-This option defines an interval in which the output will be forced to be written into the file. It is defined in seconds (default: 1 second). If the interval is disabled (-1) the file is written at the end of the execution. If the interval is set to 0, it is written on every single log entry. Too small interval may slow down the tracing. Use it only if you need to follow the tracelog in real time.
+This option defines an interval in which the trace output will be forced to be written into the TAG file. 
+
+It is defined in seconds (default: 1 second). If the interval is disabled `(-1)` the file is written at the end of the execution. If the interval is set to `0`, it is written on every single log entry. Too small interval may slow down the tracing. Use it only if you need to follow the tracelog in real time.
 
 ### `USE_DEBUG_SYMBOLS`
 
