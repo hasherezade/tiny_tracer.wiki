@@ -82,7 +82,7 @@ If the build was successful you will see the information about it in the "Output
 
 ![vs_build_ok](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_build_ok.png)
 
-Once you built both 32 and 64-bit version, run the installation script to copy the DLLs into the `install32_64` directory:
+Once you built both 32 and 64-bit version, run the installation script to copy the DLLs into the [`install32_64`](https://github.com/hasherezade/tiny_tracer/tree/master/install32_64) directory:
 
 ![vs_install](https://raw.githubusercontent.com/wiki/hasherezade/tiny_tracer/images/vs_install.png)
 
