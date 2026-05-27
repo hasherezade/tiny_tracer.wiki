@@ -256,7 +256,9 @@ By default, if ANTIVM is enabled, TinyTracer will modify the output of CPUID to 
 
 ### `EMULATE_SINGLE_STEP`
 
-_Works if ANTIDEBUG is enabled._ Defines how TinyTracer will behave if the TrapFlag was set.
+_Works if [ANTIDEBUG](https://github.com/hasherezade/tiny_tracer/wiki/The-INI-file#antidebug-windows-only) is enabled._ 
+
+Defines how TinyTracer will behave if the TrapFlag was set.
 
 | Value  | Meaning  |
 | ------ |:---------|
