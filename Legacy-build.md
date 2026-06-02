@@ -1,4 +1,5 @@
-Instructions for TinyTracer < 4.0. 
+Instructions for TinyTracer < [4.0]((https://github.com/hasherezade/tiny_tracer/blob/4.0/).
+). 
 
 The last legacy version, maintaining compatibility with older versions of Windows is [3.2](https://github.com/hasherezade/tiny_tracer/blob/3.2/).
 
