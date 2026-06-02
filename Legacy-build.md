@@ -6,7 +6,7 @@ Instructions for TinyTracer < [4.0](https://github.com/hasherezade/tiny_tracer/b
 # On Windows
 
 To compile Tiny Tracer, you need:
-+ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last tested was 3.31, MSVC)
++ [Pin](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) : a version relevant to the particular release (the last supported by TinyTracer < 4.0 is [3.31, MSVC](https://software.intel.com/sites/landingpage/pintool/downloads/pin-external-3.31-98869-gfa6f126a8-msvc-windows.zip))
   + If you need to use Pin >= 3.26 to Pin < 4.0, use [`TinyTracer.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/3.2/TinyTracer.vcxproj) - default
   + If you need to use Pin < 3.26, use [`TinyTracer_Pin3.25.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/3.2/TinyTracer_Pin3.25.vcxproj) - works for Pin: 3.19 - 3.25
   + If you need to use Pin < 3.19, use [`TinyTracer_Pin3.18.vcxproj`](https://github.com/hasherezade/tiny_tracer/blob/3.2/TinyTracer_Pin3.18.vcxproj) - works for Pin: 3.16 - 3.18
